@@ -1,4 +1,103 @@
-FGX Trading Monitor v1.7.0 (app móvil)
+FGX Trading Monitor v1.13.9 (app móvil)
+
+NOVEDADES v1.13.9
+- «Días sin operar» (cuentas, EAs, fondeadas y exámenes) ahora cuenta DÍAS DE CALENDARIO: última operación hoy = 0, ayer = 1, anteayer = 2… (antes eran bloques de 24 h exactas y una operación de ayer por la tarde aún salía como «hoy»).
+- Sustituye index.html y sw.js (caché fgx-tm-v28). Incluye lo de la v1.13.8.
+
+(anterior) NOVEDADES v1.13.8
+- Arreglo: EAs con número de copia al final en el nombre (p. ej. «WF_FASTTERHMA _5_17_193_1») se leían como 17_193_1 y no salían en ninguna demo ni enlazaban con la Librería. Ahora se reconocen como 5_17_193, igual que en la Library.
+- Sustituye index.html y sw.js (caché fgx-tm-v27).
+
+(anterior) NOVEDADES v1.13.7
+- Cuentas > Mensual (pestaña antes «Mensual EAs»): nueva tarjeta dorada «Cuenta entera» arriba del todo con el mensual de TODA la cuenta (suma de todos los EAs) en $ y en % sobre el balance inicial. Vale para MT4 y MT5, demo y VPS real. Debajo siguen las tarjetas de cada EA igual que antes.
+- Sustituye index.html y sw.js (caché fgx-tm-v26).
+
+NOVEDADES v1.13.6
+- Copiador: el aviso «Lotes incoherentes» (proteccion de lotes del receptor v1.15+) pasa a ser informativo: no cuenta en «Avisos sin ver» ni en el globo rojo.
+
+NOVEDADES v1.13.5
+- Copiador > Resumen: «Abiertas ahora» ya no depende del filtro de periodo: salen todas las copias abiertas aunque se abrieran ayer o antes.
+- Arreglo: el sw.js de la v1.13.4 salió vacío. Aquí va el bueno (caché fgx-tm-v24). Sustituye también sw.js.
+
+NOVEDADES v1.13.4
+- Copiador > Resumen: «Últimas copias cerradas» enseña todas las cerradas de hoy (mínimo las 8 últimas).
+
+NOVEDADES v1.13.3
+- Arreglo: en Copiador > Avisos la antigüedad salía como «1247317535 d» (y también «Última copia»); ahora sale «hace 5 min», «hace 2 h», etc.
+
+NOVEDADES v1.13.2
+- Copiador > Resumen: nueva sección «Abiertas ahora» con TODAS las copias abiertas (antes solo salían las 8 más recientes y las abiertas más antiguas quedaban fuera). «Últimas copias» pasa a mostrar las 8 últimas cerradas.
+
+NOVEDADES v1.13.1
+- Arreglo: los números de Balance, Hoy y Max DD ya no se cortan en móviles estrechos.
+
+NOVEDADES v1.13.0
+- Tarjetas de cuenta (Cuentas y Demo): curva de equity (P&L acumulado) y tarjeta algo más grande (letras, cuadros y espacios).
+
+NOVEDADES v1.12.1
+- Pestaña Cuentas (VPS): selector Todas | ⭐ Mi vista (elige las cuentas que quieras ver; se guarda en el móvil). Sin MT4/MT5 aquí.
+
+NOVEDADES v1.12.0
+- Pestaña Demo: selector MT4 | MT5 | ⭐ Mi vista. Las tarjetas y el resumen son los de siempre.
+- ⭐ Mi vista: pulsa «✎ Elegir cuentas», marca las que quieras y «Listo». Se guarda en el móvil.
+- Carpeta MT5 demo: Ajustes › Demo PC MT5 (vacío = la busca por nombre «Csv demo pc MT5»).
+
+NOVEDADES v1.11.0
+- Copiador: la línea madre → receptores se pinta según el latido del copiador v1.13 (uno por minuto). Terminal cerrada / sin latido / madre sin datos = rojo.
+- Botones «💓 Rojo a los N min» (2/4/10/30) y «🔔 Silenciar» (fines de semana). Sin latido en el archivo (copiador antiguo) = lógica anterior.
+
+NOVEDADES v1.10.5 (= v1.10.4 con los umbrales de examen en 15 y 20 días)
+- Cuentas de EXAMEN (nombre con f1, f2, examen, challenge o verificación; palabras editables en Ajustes): aviso naranja a los 15 días sin operar y rojo a los 20 (configurable), también en el banner de Inicio y en los avisos de las pestañas.
+- Todas las tarjetas de cuenta muestran «última op. hace X d» (sin alerta, en gris) mientras no pasen el umbral.
+- Portafolios guardados: el nombre se muestra completo (varias líneas) en vez de cortarse con «…».
+
+NOVEDADES v1.10.3
+- Copiador: si el receptor no pudo leer el cierre real de una copia, la fila sale «sin datos» (antes salía $0 y un coste falso) y no cuenta en el coste de copiar.
+- Copiador: si la madre ya cerró y la copia sigue abierta, la fila sale «⚠ abierta · la madre ya cerró» y el Resumen lo cuenta.
+- Ver también receptor v1.12 (paquete fgx-copier-paso3h).
+
+NOVEDADES v1.10.2
+- «⚠ N días sin operar» ahora es de la CUENTA ENTERA: días desde su última operación; sale cuando pasa el umbral de Ajustes (rojo al triple). En Inicio: «N cuentas sin operar». Ya no cuenta EAs sueltos del historial.
+
+NOVEDADES v1.10.1
+- «⚠ N sin operar» (tarjetas de cuenta e Inicio) ya solo cuenta EAs que operaban hace poco y se pararon (entre el umbral de alerta y 60 días). Antes contaba también los grupos antiguos del historial (OTOD marcaba 1605).
+
+NOVEDADES v1.10.0
+- Copiador rehecho igual que en FGX Library: Resumen · Coste · Calidad · Seguim. · Avisos, con filtros de canal, periodo y receptor.
+- El coste de copiar compara la copia con la madre escalada al MISMO RIESGO en dólares (antes comparaba sin escalar y salía un desfase). La madre se busca en el CSV de su propia cuenta.
+- Seguimiento: toca una fila para ver madre, copia y diferencia. Cada EA lleva sus botones SQX / Demo real.
+- Avisos: se pueden marcar como vistos uno a uno; los vistos de más de 1 día se ocultan (con botón para mostrarlos).
+
+NOVEDADES v1.9.4
+- Cuentas fondeadas sin operar: toda cuenta con «fondeada» en el nombre (Cuentas VPS o Demo PC) avisa a los 20 días sin operar (naranja) y a los 25 (rojo). Cartel arriba en Cuentas/Demo y dentro de la cuenta, marca en su tarjeta y un punto con el número en la pestaña. Los límites y las cuentas a no vigilar se cambian en Más > Ajustes > Cuentas fondeadas. Los días cuentan desde la última operación abierta o cerrada.
+
+NOVEDADES v1.9.3
+- Copiador > Avisos: «Madre sin señal» y «Emisor ocupado» salen como un solo aviso con contador (antes un aviso por cada corte). Se marca como recuperada cuando vuelve la señal.
+
+NOVEDADES v1.9.2
+- Copiador: los nombres salen de los EAs del copiador. El emisor de la madre tiene ahora el parámetro «Nombre de esta madre» y los receptores su «Etiqueta». La madre se reconoce por su número de cuenta (lo escribe el emisor), ya no por ticket ni por nombre del CSV. Hace falta poner el emisor y el receptor nuevos.
+
+NOVEDADES v1.9.1
+- Copiador > Cuentas: ya no se adivina la cuenta madre por el nombre. Solo sale la cuenta cuyo CSV contiene el ticket de las operaciones copiadas.
+
+NOVEDADES v1.9.0
+- Nueva pestaña 🔁 Copiador (entre Fondeos y Más), solo lectura. Lee la carpeta «FGX Copier» de tu Drive (la que llenan el emisor y los receptores del copiador; si tiene otro nombre, ponla en Ajustes).
+- Cuentas: la cuenta madre (se detecta por el ticket de sus operaciones en su CSV) y cada receptor, con su saldo (si su cuenta está en la app), última copia, copias abiertas y avisos.
+- Seguimiento: hoy / semana / mes / todo, por receptor. Curva madre contra receptor, diferencia, riesgo medio y operación por operación (EA, activo, madre, receptor, riesgo). Se resaltan las que tardaron 500 ms o más o salieron mucho distintas. Por mes al final.
+- Calidad: retraso medio, deslizamiento, comparativa de resultado y detalle por receptor.
+- Avisos: copia sin cerrar (arriba, en rojo), símbolo no encontrado, lote mínimo, copia fallida, receptor caído/reconectado. Agrupados con contador. Globito rojo en la pestaña con los avisos sin ver y botón «Marcar todo como visto».
+- La app necesita el ticket de la madre: lo lee de la columna Ticket de su CSV. Las operaciones manuales salen como «manual».
+
+NOVEDADES v1.8.2
+- ARREGLO IMPORTANTE: al entrar en una cuenta (VPS o Demo), en Rendimiento, la app se quedaba bloqueada. Era un fallo introducido en la v1.6.0 (dos funciones con el mismo nombre). Corregido: ahora abre al instante.
+
+NOVEDADES v1.8.1
+- Al abrir una combinación en Automático, Robustos o «Elegir EAs» de Fondeos ya se ve, antes de guardar, la curva de equity y las métricas completas (Net, Ret/DD, Max DD, win rate, profit factor, trades, racha), con selector SQX / Demo real y con el riesgo de cada EA.
+
+NOVEDADES v1.8.0
+- Capturas de la Librería (overview y equity) y las de la ficha del EA: toca la foto y se abre a pantalla completa. Zoom con dos dedos, arrastrar para moverla, doble toque para ampliar/reducir, y se cierra con la ✕, tocando fuera o con el botón atrás del móvil.
+- Portafolios > Manuales: nueva sección «De FGX Library» con los portafolios que tienes en la Library (solo lectura, se leen de portafolios.json de la carpeta FGX LIBRERIA y se actualizan solos). Se pueden ver con métricas SQX / Demo real, Monte Carlo y usar en Fondeos. Botón «Copiar a editable» para hacer una copia propia en el móvil.
+- Los riesgos por EA se toman como en el PC: el fijado en el portafolio, si no el específico de la Library y si no el riesgo general de la Library.
 
 NOVEDADES v1.7.0 (fase 5)
 - Nueva pestaña 🏦 Fondeos (Favoritos pasa a «Más»): simulador de cuenta fondeada como en el PC. Elige un portafolio guardado, fuente (Demo real / SQX), capital, Fase 1 y Fase 2 (objetivo, DD diario, DD total), modo realista y riesgo por EA.

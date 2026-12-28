@@ -78,7 +78,15 @@ h1.pt{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.14e
 .row{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
 .big{font-family:var(--mono);font-weight:600;font-size:26px;letter-spacing:-.02em}
 .nm{font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nm.wrap{white-space:normal;overflow:visible;word-break:break-word;line-height:1.25}
 .sub{font-size:10px;letter-spacing:.14em;color:var(--dimmer);text-transform:uppercase;margin-bottom:2px}
+.card.acx{padding:18px 18px 16px;border-radius:18px;margin-bottom:16px}
+.card.acx .nm{font-size:18px}.card.acx .sub{font-size:10.5px}
+.card.acx .big{font-size:26px!important}
+.card.acx .eqs{margin:12px 0 2px;border:1px solid rgba(120,170,230,.16);border-radius:13px;background:rgba(0,0,0,.25);padding:9px 10px 4px}
+.card.acx .eqs .lbl{font-size:9.5px;display:flex;justify-content:space-between;margin-bottom:3px}
+.card.acx .grid3{gap:8px;margin-top:14px}.card.acx .m{padding:11px 9px;min-width:0;overflow:hidden}.card.acx .m .lbl{letter-spacing:.08em;font-size:9.5px;white-space:nowrap}.card.acx .m .v{white-space:nowrap;letter-spacing:-.02em;overflow:visible;text-overflow:clip}
+.card.acx .chips{margin-top:14px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .m{border-radius:10px;border:1px solid var(--line);background:var(--bg3);padding:8px 9px;min-width:0}
@@ -116,6 +124,7 @@ h1.pt{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.14e
 .num.big2{font-size:19px;padding:3px 11px}
 .fold{display:flex;align-items:center;gap:8px;padding:10px 6px;font-size:13px;font-weight:600;color:#c3cfdd;cursor:pointer;border-bottom:1px solid var(--line)}.fold .fa{color:var(--blue);width:10px}
 .srch{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(9,17,32,.8);color:var(--text);font-size:14px;margin-bottom:10px;font-family:inherit;outline:none}
+.lb{position:fixed;inset:0;z-index:99;background:rgba(2,6,14,.97);display:flex;align-items:center;justify-content:center;touch-action:none;overflow:hidden}.lb[hidden]{display:none}.lb img{max-width:100%;max-height:100%;transform-origin:center;user-select:none;-webkit-user-drag:none;will-change:transform}.lbx{position:absolute;top:calc(env(safe-area-inset-top) + 12px);right:12px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid rgba(24,180,255,.5);background:rgba(10,20,36,.85);color:#fff;font-size:20px;cursor:pointer}.lbh{position:absolute;bottom:calc(env(safe-area-inset-bottom) + 14px);left:0;right:0;text-align:center;font-size:11px;color:#8aa;letter-spacing:.06em;pointer-events:none}img.cap{cursor:zoom-in}
 .cap{width:100%;border-radius:10px;display:block;min-height:70px;background:#0a1220}
 .chk{width:24px;height:24px;border-radius:8px;border:1.5px solid #2a3b57;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#18b4ff;font-size:15px;margin-top:2px}.chk.on{border-color:#18b4ff;background:rgba(24,180,255,.22)}
 .crow .ri{width:116px}.crow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:13px}.crow:first-child{border-top:0}.ss{font-size:10px;color:var(--dimmer);margin-top:2px}.mcb{margin-top:10px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(9,17,32,.6)}.pbar{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden;margin:8px 0}.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#18b4ff,#2ee6a0)}.cfgc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cfgc button{font-size:11px;padding:7px 11px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--dim);cursor:pointer}.cfgc button.on{color:#fff;border-color:rgba(24,180,255,.6);background:rgba(24,180,255,.18)}
@@ -135,6 +144,10 @@ h1.pt{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.14e
 
 /* meses */
 .yr{display:flex;justify-content:space-between;padding:6px 10px;margin:8px 0 4px;border-radius:8px;background:rgba(24,180,255,.07);border:1px solid rgba(24,180,255,.18);font-size:10px;font-weight:700;color:var(--blue);letter-spacing:.1em}
+.mc .mp{font-size:9px;font-family:var(--mono);opacity:.85;margin-top:1px}
+.card.macc{border-color:rgba(230,184,74,.55);box-shadow:0 0 22px rgba(230,184,74,.12);background:linear-gradient(160deg,rgba(40,32,14,.55),rgba(8,14,26,.9) 55%)}
+.macc .mct{font-weight:700;font-size:15px;color:#f3d98a}.macc .mtt{font-weight:700;font-size:15px;text-align:right}.macc .mtt small{display:block;font-size:10px;font-weight:500;opacity:.85}
+.macc .yr{background:rgba(230,184,74,.08);border-color:rgba(230,184,74,.3);color:var(--gold)}
 .mcells{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .mc{border-radius:9px;border:1px solid var(--line);background:var(--bg3);padding:7px 4px;text-align:center}
 .mc .ml{font-size:9px;color:var(--dimmer);margin-bottom:2px}.mc .mv{font-size:11px;font-weight:600;font-family:var(--mono)}
@@ -196,6 +209,22 @@ h1.pt{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.14e
 .toast.show{opacity:1}
 ::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{background:var(--line2);border-radius:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== Copiador ===== */
+.nav .it{overflow:visible}.nav .it.on::after{border-radius:12px}
+.cbadge{position:absolute;top:1px;right:14%;min-width:16px;height:16px;padding:0 4px;border-radius:99px;background:var(--red);color:#fff;font-size:9px;display:grid;place-items:center;font-family:var(--mono);box-shadow:0 0 10px rgba(255,93,120,.7);letter-spacing:0}
+.cbadge[hidden]{display:none}
+.cbar{height:7px;border-radius:99px;background:rgba(120,170,230,.12);overflow:hidden;margin:5px 0 3px}
+.ctr{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(120,170,230,.08);font-size:12px}
+.ctr:last-child{border:0}.ctr .l{flex:1;min-width:0}.ctr .l b{display:block;font-size:12.5px}
+.ctr .r2{text-align:right;font-family:var(--mono);font-size:11.5px;white-space:nowrap}
+.ctr.can{background:linear-gradient(90deg,rgba(230,184,74,.12),transparent);margin:0 -14px;padding:9px 14px;border-left:2px solid var(--gold)}
+.csev{width:8px;align-self:stretch;border-radius:4px;flex:none}
+.ccnt{font-family:var(--mono);font-size:10px;padding:1px 7px;border-radius:99px;background:rgba(255,255,255,.07);color:var(--text);margin-left:6px;font-weight:400}
+.card.ccrit{border-color:rgba(255,93,120,.5);--ac:#ff5d78;animation:glowr 4s ease-in-out infinite}
+.card.cwarn{border-color:rgba(230,184,74,.5);--ac:#e6b84a}
+.card.cdown{border-color:rgba(255,93,120,.5);--ac:#ff5d78}
+.cdet{font-size:11px;color:var(--dim);line-height:1.4}
 </style>
 </head>
 <body>
@@ -207,21 +236,23 @@ h1.pt{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.14e
   </header>
   <main class="content" id="content"></main>
   <nav class="nav" id="nav">
-    <div class="it on" data-tab="cuentas"><i>☁</i>Cuentas</div>
-    <div class="it" data-tab="demo"><i>🖥</i>Demo</div>
+    <div class="it on" data-tab="cuentas"><i>☁</i>Cuentas<span class="cbadge" id="fondBadgeV" hidden></span></div>
+    <div class="it" data-tab="demo"><i>🖥</i>Demo<span class="cbadge" id="fondBadgeD" hidden></span></div>
     <div class="it" data-tab="lib"><i>📚</i>Librería</div>
     <div class="it" data-tab="port"><i>🧩</i>Portafolios</div>
     <div class="it" data-tab="fond"><i>🏦</i>Fondeos</div>
+    <div class="it" data-tab="cop"><i>🔁</i>Copiador<span class="cbadge" id="copBadge" hidden></span></div>
     <div class="it" data-tab="mas"><i>☰</i>Más</div>
   </nav>
 </div>
 <div class="toast" id="toast"></div>
+<div class="lb" id="lb" hidden><button class="lbx" id="lbx" aria-label="Cerrar">✕</button><img id="lbi" alt=""><div class="lbh">Pellizca para ampliar · doble toque · toca fuera para cerrar</div></div>
 <script>
 'use strict';
 /* FGX Trading Monitor · v1.0.1 · SOLO LECTURA (Drive readonly)
    Lectura de CSV al estilo FGX Strategy Library: cabecera por nombre, orden por cierre, BOM,
    identificación de estrategia por nombre o comentario, SQX con fecha en el nombre. */
-var VERSION = '1.7.0';
+var VERSION = '1.13.9';
 var CLIENT_ID = '40558411875-ga9v8q1ado8g37fd3r1abbj79p41ervh.apps.googleusercontent.com';
 var SCOPES = 'https://www.googleapis.com/auth/drive.readonly https://www.googleapis.com/auth/drive.file';   /* lectura + escribir SOLO el archivo de portafolios que crea la propia app */
 
@@ -229,7 +260,7 @@ var SCOPES = 'https://www.googleapis.com/auth/drive.readonly https://www.googlea
 function ls(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
 function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 function lsDel(k) { try { localStorage.removeItem(k); } catch (e) {} }
-var F = { vps: ls('tm_folder_id', '14v9ZVOKdgEXjOOto1XvmJxBl7Nq8ewUP'), demo: ls('tm_folder2_id', '1SWfvkkglqVgVSMoNzCIrnAgUbPkD0DlG'), sqx: ls('tm_folder_sqx_id', '1rt6pDQqsMpTiCUzrmyYfv2CMKPKq9h2r'), lib: ls('tm_folder_lib_id', '') };
+var F = { vps: ls('tm_folder_id', '14v9ZVOKdgEXjOOto1XvmJxBl7Nq8ewUP'), demo: ls('tm_folder2_id', '1SWfvkkglqVgVSMoNzCIrnAgUbPkD0DlG'), demo5: ls('tm_folder3_id', ''), d5: '', sqx: ls('tm_folder_sqx_id', '1rt6pDQqsMpTiCUzrmyYfv2CMKPKq9h2r'), lib: ls('tm_folder_lib_id', ''), cop: ls('tm_folder_cop_id', '') };
 var ALERT_DAYS = parseInt(ls('tm_alert_days', '')) || 7;
 var token = ls('tm_token', null), tokenExp = +ls('tm_token_exp', 0) || 0;
 var tokenClient = null;
@@ -267,6 +298,23 @@ function sidOf(s) {
   var all = s.match(/\d{1,4}_\d{1,4}_\d{1,4}/g);
   return all && all.length ? all[all.length - 1] : null;
 }
+/* nombres con número de copia: «..._5_17_193_1» = EA 5_17_193 copia 1 (igual que la Library): candidatos = 3 últimos números o, si hay 4 o más, los 3 anteriores al último */
+function sidCands(s) {
+  s = String(s || '').replace(/\[[^\]]*\]\s*$/, '').replace(/[.\s_\-]+$/, '').trim();
+  var mm = /(\d+(?:[_ .\-]\d+)+)\s*$/.exec(s); if (!mm) return null;
+  var g = mm[1].split(/[_ .\-]/); if (g.length < 4) return null;
+  return [g.slice(-3), g.slice(-4, -1)];
+}
+function pickSid(t, known) {
+  var cs = t.cands;
+  if (cs && cs.length > 1) {
+    var a = cs[0].join('_'), b = cs[1].join('_');
+    if (known && known[b]) return b;
+    if (known && known[a]) return a;
+    if (cs[0][2].length === 1 && cs[0][1].length >= 3) return b;
+  }
+  return resolveSid(t.sid, known);
+}
 /* el comentario de MT4 se corta a 31 caracteres: "1_27_5" puede ser 1_27_595 (solo si hay una única opción) */
 function resolveSid(sid, known) {
   if (!sid || !known || known[sid]) return sid;
@@ -295,7 +343,7 @@ function parseAccount(txt, file, src) {
   if (!lines.length) { acc.trades = []; return acc; }
   var hdr = lines[0].split(sep).map(normH);
   var ix = function (n) { return hdr.indexOf(n); };
-  var I = { ea: ix('ea'), magic: ix('magic'), sym: ix('symbol'), type: ix('type'), open: ix('opentime'), close: ix('closetime'), lots: ix('lots'), pnl: ix('profit'), com: ix('commission'), swap: ix('swap'), cm: ix('comment') };
+  var I = { ea: ix('ea'), magic: ix('magic'), sym: ix('symbol'), type: ix('type'), open: ix('opentime'), close: ix('closetime'), lots: ix('lots'), pnl: ix('profit'), com: ix('commission'), swap: ix('swap'), cm: ix('comment'), tk: ix('ticket') };
   if (I.close < 0 || I.pnl < 0) throw new Error('no encuentro CloseTime / Profit en la cabecera');
   var trades = [];
   for (var i = 1; i < lines.length; i++) {
@@ -306,7 +354,7 @@ function parseAccount(txt, file, src) {
     var comment = I.cm >= 0 ? (c[I.cm] || '') : '';
     var ea = c[I.ea] || comment || ('EA_' + (c[I.magic] || '?'));
     var pnl = (parseFloat(c[I.pnl]) || 0) + (I.com >= 0 ? parseFloat(c[I.com]) || 0 : 0) + (I.swap >= 0 ? parseFloat(c[I.swap]) || 0 : 0);
-    trades.push({ ea: ea, sid: sidOf(ea) || sidOf(comment), magic: c[I.magic] || '', symbol: c[I.sym] || '', type: (c[I.type] || '').toUpperCase(), open: open, close: close, lots: parseFloat(c[I.lots]) || 0, pnl: pnl });
+    trades.push({ ticket: I.tk >= 0 ? (c[I.tk] || '') : '', ea: ea, sid: sidOf(ea) || sidOf(comment), cands: sidCands(ea), magic: c[I.magic] || '', symbol: c[I.sym] || '', type: (c[I.type] || '').toUpperCase(), open: open, close: close, lots: parseFloat(c[I.lots]) || 0, pnl: pnl });
   }
   trades.sort(function (a, b) { return a.close - b.close; });   /* igual que la Library: orden por cierre */
   acc.trades = trades;
@@ -334,10 +382,10 @@ function calc(trades) {
 function buildEAs(acc, known) {
   var g = {}, order = [];
   acc.trades.forEach(function (t) {
-    var sid = resolveSid(t.sid, known), key = sid || t.ea;
+    var sid = pickSid(t, known), key = sid || t.ea;
     if (!g[key]) {
       var nm = cleanName(t.ea);
-      if (sid) nm = nm.replace(/(\d{1,4})[_ ](\d{1,4})[_ ](\d{1,4})\s*$/, sid);   /* nombre cortado por MT4 -> id completo */
+      if (sid) { var n4 = /(\d{1,4})[_ ](\d{1,4})[_ ](\d{1,4})[_ ](\d{1,4})\s*$/.exec(nm); if (n4 && t.cands && t.cands.length > 1 && n4[1] + '_' + n4[2] + '_' + n4[3] === sid) nm = nm.replace(/(\d{1,4})[_ ](\d{1,4})[_ ](\d{1,4})[_ ](\d{1,4})\s*$/, sid); else nm = nm.replace(/(\d{1,4})[_ ](\d{1,4})[_ ](\d{1,4})\s*$/, sid); }   /* nombre cortado por MT4 -> id completo */
       g[key] = { key: key, sid: sid, name: nm, symbol: t.symbol, raw: [] }; order.push(key);
     }
     g[key].raw.push(t);
@@ -346,7 +394,51 @@ function buildEAs(acc, known) {
   var m = calc(acc.trades); for (var x in m) acc[x] = m[x];
 }
 function dayPnl(trades, day) { return trades.reduce(function (s, t) { return sameDay(t.close, day) ? s + t.pnl : s; }, 0); }
-function idle(e) { return e.last ? Math.floor((Date.now() - e.last) / 86400000) : 9999; }
+/* «sin operar» solo avisa de EAs que operaban hace poco y se pararon (no de los que llevan meses o años parados, ni de grupos sueltos del historial) */
+var ALERT_MAX = 60;
+function idleAlert(e) { var d = idle(e); return d > ALERT_DAYS && d <= ALERT_MAX; }
+/* días de CALENDARIO desde una fecha: última operación hoy = 0, ayer = 1, anteayer = 2… */
+function calDays(ts) { var n = new Date(), d = new Date(ts); return Math.max(0, Math.round((Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) - Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5)); }
+function idle(e) { return e.last ? calDays(e.last) : 9999; }
+
+/* ---------- cuentas fondeadas sin operar: aviso naranja a los 20 días y rojo a los 25 (configurable) ---------- */
+var FOND_W = parseInt(ls('tm_fond_w', '')) || 20, FOND_R = parseInt(ls('tm_fond_r', '')) || 25, FOND_SKIP = ls('tm_fond_skip', '');
+var EXAM_W = parseInt(ls('tm_exam_w', '')) || 15, EXAM_R = parseInt(ls('tm_exam_r', '')) || 20, EXAM_KW = ls('tm_exam_kw', 'f1,f2,examen,challenge,verificacion');
+function examKind(nm) {   // «f1», «f2» = palabra suelta; el resto de palabras, dentro del nombre
+  var toks = nm.split(/[^a-z0-9]+/), kws = EXAM_KW.split(',').map(function (x) { return normS(x).trim(); }).filter(Boolean);
+  return kws.some(function (k) { return k.length <= 3 ? toks.indexOf(k) >= 0 : nm.indexOf(k) >= 0; });
+}
+function normS(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+function fdate(d) { return pad(d.getDate()) + '/' + pad(d.getMonth() + 1) + '/' + d.getFullYear(); }
+function fondInfo(a) {
+  if (!a || !a.trades || !a.trades.length) return null;
+  var nm = normS(a.name), kind = nm.indexOf('fondead') >= 0 ? 'fund' : examKind(nm) ? 'exam' : ''; if (!kind) return null;
+  var skip = FOND_SKIP.split(',').map(function (x) { return normS(x).trim(); }).filter(Boolean);
+  for (var i = 0; i < skip.length; i++) if (nm.indexOf(skip[i]) >= 0) return null;
+  var last = 0; a.trades.forEach(function (t) { var c = t.close ? +t.close : 0, o = t.open ? +t.open : 0; if (c > last) last = c; if (o > last) last = o; });
+  if (!last) return null;
+  var days = calDays(last);
+  var W = kind === 'exam' ? EXAM_W : FOND_W, R = kind === 'exam' ? EXAM_R : FOND_R;
+  return { days: days, last: new Date(last), kind: kind, lvl: days >= R ? 2 : days >= W ? 1 : 0 };
+}
+function fondList(accs) { var o = []; (accs || D.vps.concat(D.demo)).forEach(function (a) { var f = fondInfo(a); if (f) o.push({ a: a, f: f }); }); return o.sort(function (x, y) { return y.f.days - x.f.days; }); }
+function fondChip(a) {
+  var f = fondInfo(a); if (!f) return '';
+  return chip((f.lvl === 2 ? '🔴' : f.lvl === 1 ? '🟠' : f.kind === 'exam' ? '📝' : '🏦') + (f.kind === 'exam' ? ' Examen · ' : ' Fondeada · ') + (f.lvl ? (f.days === 1 ? '1 día' : f.days + ' días') + ' sin operar' : (f.days === 0 ? 'operó hoy' : 'operó hace ' + f.days + ' d')), f.lvl === 2 ? 'r' : f.lvl === 1 ? 'a' : 'g');
+}
+function fondBanner(accs, noGo) {
+  return fondList(accs).filter(function (x) { return x.f.lvl > 0; }).map(function (x) {
+    var red = x.f.lvl === 2;
+    return '<div class="card' + (noGo ? '' : ' click') + '"' + (noGo ? '' : ' data-a="acc" data-k="' + enc(x.a.id) + '"') + ' style="border-color:' + (red ? 'rgba(255,93,120,.55)' : 'rgba(255,176,46,.5)') + ';background:' + (red ? 'rgba(255,93,120,.09)' : 'rgba(255,176,46,.09)') + '"><div class="row" style="align-items:center"><div style="min-width:0"><div class="nm" style="color:' + (red ? 'var(--red)' : '#ffb02e') + '">' + (red ? '🔴 ' : '🟠 ') + esc(x.a.name) + '</div><div class="d" style="font-size:11.5px;margin-top:3px">' + (x.f.kind === 'exam' ? 'Examen' : 'Fondeada') + ' · ' + (x.f.days === 1 ? '1 día' : x.f.days + ' días') + ' sin operar · última operación ' + fdate(x.f.last) + (x.f.kind === 'exam' ? '. Si no operas, el examen no avanza.' : '. Las empresas suelen dar de baja la cuenta a los 30 días.') + '</div></div>' + (noGo ? '' : '<span style="font-size:20px;color:var(--dim)">›</span>') + '</div></div>';
+  }).join('');
+}
+function fondBadges() {
+  [['fondBadgeV', D.vps], ['fondBadgeD', D.demo]].forEach(function (p) {
+    var b = document.getElementById(p[0]); if (!b) return;
+    var l = fondList(p[1]).filter(function (x) { return x.f.lvl > 0; }), red = l.some(function (x) { return x.f.lvl === 2; });
+    b.hidden = !l.length; b.textContent = l.length; b.style.background = red ? 'var(--red)' : '#ffb02e'; b.style.boxShadow = '0 0 10px ' + (red ? 'rgba(255,93,120,.7)' : 'rgba(255,176,46,.7)');
+  });
+}
 function dirOf(e) { return e.buys && e.sells ? 'L+C' : e.sells ? 'CORTO' : 'LARGO'; }
 
 /* ---------- SQX históricos ---------- */
@@ -382,8 +474,8 @@ function sqxIdFromName(name) {
 }
 
 /* ---------- Google Drive (solo lectura) ---------- */
-var D = { vps: [], demo: [], sqx: {}, lib: { files: {}, meta: {}, imgs: {}, snaps: {} }, warn: [], updated: null, fromCache: false, sqxFiles: 0 };
-var S = { tab: 'cuentas', stack: [], pfSrc: 'demo', pfMode: 'man', pick: {}, pkF: {}, pkQ: '', delArm: '', pfNote: '', libQ: '', libF: 'all', libOpen: {}, rachaView: 'cuentas', rankFilter: 'global', opsDay: null, loading: false, live: 'load', prog: '' };
+var D = { vps: [], demo: [], sqx: {}, lib: { files: {}, meta: {}, imgs: {}, snaps: {} }, warn: [], updated: null, fromCache: false, sqxFiles: 0, libPorts: [] };
+var S = { vp: ls('tm_vps_view', 'all'), dp: ls('tm_demo_plat', 'mt4'), vEdit: false, tab: 'cuentas', stack: [], pfSrc: 'demo', pfMode: 'man', pick: {}, pkF: {}, pkQ: '', delArm: '', pfNote: '', libQ: '', libF: 'all', libOpen: {}, rachaView: 'cuentas', rankFilter: 'global', opsDay: null, loading: false, live: 'load', prog: '' };
 function authErr() { var e = new Error('Sesión caducada'); e.auth = true; return e; }
 function tokenOk() { return !!token && (!tokenExp || Date.now() < tokenExp - 30000); }
 async function dget(url) {
@@ -484,6 +576,18 @@ async function listKids(id) {
   } while (pt);
   return out;
 }
+/* carpeta «Csv demo pc MT5» (cuentas demo MT5): la de Ajustes, o la busco por nombre en tu Drive */
+async function findDemo5(co) {
+  if (F.demo5) return F.demo5;
+  var c = await kvGet('demo5id'); if (c || co) return c || '';
+  try {
+    var q = encodeURIComponent("name='Csv demo pc MT5' and mimeType='application/vnd.google-apps.folder' and trashed=false");
+    var r = await dget('https://www.googleapis.com/drive/v3/files?q=' + q + '&fields=files(id,name)&supportsAllDrives=true&includeItemsFromAllDrives=true');
+    var j = await r.json(), f = (j.files || [])[0];
+    if (f) { kvSet('demo5id', f.id); return f.id; }
+  } catch (e) { if (e.auth) throw e; }
+  return '';
+}
 async function findLibRoot() {
   if (F.lib) return F.lib;
   var c = await kvGet('libroot'); if (c) return c;
@@ -492,6 +596,21 @@ async function findLibRoot() {
   var j = await r.json(), f = (j.files || [])[0];
   if (f) { kvSet('libroot', f.id); return f.id; }
   return null;
+}
+/* portafolios de FGX Library (portafolios.json en la carpeta FGX LIBRERIA): solo lectura */
+async function loadLibPorts(co) {
+  var cached = async function () { var c = await kvGet('libports'); D.libPorts = Array.isArray(c) ? c : []; };
+  try {
+    if (co) return await cached();
+    var root = await findLibRoot(); if (!root) return await cached();
+    var q = encodeURIComponent("name='portafolios.json' and '" + root + "' in parents and trashed=false");
+    var r = await dget('https://www.googleapis.com/drive/v3/files?q=' + q + '&fields=files(id,name)&supportsAllDrives=true&includeItemsFromAllDrives=true');
+    var f = ((await r.json()).files || [])[0]; if (!f) { D.libPorts = []; kvSet('libports', []); return; }
+    var j = await (await dget('https://www.googleapis.com/drive/v3/files/' + f.id + '?alt=media&supportsAllDrives=true')).json();
+    var base = j.settings && +j.settings.risk > 0 ? +j.settings.risk : 200;
+    D.libPorts = (j.portfolios || []).map(function (x) { return { id: 'L' + x.id, name: x.name || 'Portafolio', ids: (x.ids || []).map(String), risk: Object.assign({}, (j.settings && j.settings.over) || {}, x.risk || {}), base: base, src: x.source === 'bt' ? 'sqx' : 'demo', created: x.created || 0, updated: x.created || 0, kind: 'lib', ro: true }; });
+    kvSet('libports', D.libPorts);
+  } catch (e) { if (e && e.auth) throw e; console.error(e); await cached(); }
 }
 async function loadLib(co) {
   var idx = { files: {}, meta: {}, imgs: {}, snaps: {} };
@@ -566,8 +685,12 @@ async function loadAll(co) {
   if (first) showLoading(co ? 'Abriendo datos guardados…' : 'Conectando con Drive…');
   try {
     var libP = loadLib(co);
-    var r = await Promise.all([loadAccounts('vps', co), loadAccounts('demo', co), loadSqx(co, libP)]);
-    D.vps = r[0]; D.demo = r[1]; D.sqx = r[2]; D.lib = await libP; D.lib.imgs = D.lib.imgs || {}; D.lib.snaps = D.lib.snaps || {};
+    F.d5 = await findDemo5(co);
+    var r = await Promise.all([loadAccounts('vps', co), loadAccounts('demo', co), loadSqx(co, libP), F.d5 ? loadAccounts('d5', co) : Promise.resolve([])]);
+    r[1].forEach(function (a) { a.plat = 'mt4'; }); r[3].forEach(function (a) { a.plat = 'mt5'; });
+    r[1] = r[1].concat(r[3]); r[1].forEach(function (a, i) { a.color = COLORS[i % COLORS.length]; });   /* D.demo = demos MT4 + MT5 (cada cuenta lleva a.plat) */
+    D.vps = r[0]; D.demo = r[1]; D.sqx = r[2]; D.lib = await libP; D.lib.imgs = D.lib.imgs || {}; D.lib.snaps = D.lib.snaps || {}; await loadLibPorts(co);
+    D.cop = await loadCop(co);
     D.vps.concat(D.demo).forEach(function (a) { buildEAs(a, D.sqx); });
     D.updated = new Date(); D.fromCache = !!co;
     if (!co) pfPull().then(function () { if (S.tab === 'port' && !S.stack.length) render(); }).catch(function () {});
@@ -712,25 +835,76 @@ function equity(trades) { var e = [0], s = 0; trades.forEach(function (t) { s +=
 function span(trades) { function f(d) { return d.getDate() + ' ' + MES[d.getMonth()] + ' ' + String(d.getFullYear()).slice(2); } return trades.length ? [f(trades[0].close), f(trades[trades.length - 1].close)] : null; }
 
 /* ---------- pantallas ---------- */
+/* curva de equity (P&L acumulado) para la tarjeta de cuenta, más alta que la mini-curva normal */
+/* caja pequeña que ajusta el tamaño de la cifra a su longitud para que nunca se corte */
+function mBoxA(l, v, c) { var n = String(v).length, fs = n <= 5 ? 17 : n === 6 ? 16 : n === 7 ? 14 : n === 8 ? 12.5 : 11; return '<div class="m"><div class="lbl">' + l + '</div><div class="v ' + (c || '') + '" style="font-size:' + fs + 'px">' + v + '</div></div>'; }
+function eqCurve(a) {
+  var t = a.trades.slice().sort(function (x, y) { return x.close - y.close; }), c = 0, pts = [0];
+  t.forEach(function (x) { pts.push(c += x.pnl); });
+  if (pts.length < 3) return '';
+  return '<div class="eqs"><div class="lbl"><span>Equity</span><span>' + a.n + ' trades</span></div>' + spark(pts, c >= 0 ? '#2ee6a0' : '#ff5d78').replace('height:44px', 'height:84px') + '</div>';
+}
+function vKey(a) { return a.src === 'vps' ? 'vps:' + a.name : (a.plat === 'mt5' ? 'mt5:' : 'mt4:') + a.name; }
+function vistaKeys() { try { var v = JSON.parse(ls('tm_vista', '[]')); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+function vistaSet(v) { lsSet('tm_vista', JSON.stringify(v)); }
 function vAccounts(src) {
   var accs = src === 'vps' ? D.vps : D.demo, title = src === 'vps' ? 'Cuentas VPS' : 'Demo PC';
   if (!accs.length) {
     if (!tokenOk() && !D.fromCache) return '<h1 class="pt">' + title + '</h1>' + emptyHtml('🔌', 'Conecta con Google Drive', 'La app lee los CSV de tus carpetas de Drive y solo escribe su propio archivo de portafolios.', '<button class="btn pri" data-a="connect">Conectar con Google Drive</button>');
     return '<h1 class="pt">' + title + '</h1>' + noteHtml() + emptyHtml('📂', 'Sin cuentas', src === 'vps' ? 'No hay archivos <b>EA_Trades_*.csv</b> en la carpeta de cuentas VPS.' : 'No hay archivos <b>EA_Trades_*.csv</b> en la carpeta Demo PC. Comprueba que el exportador y la sincronización con Drive estén activos.');
   }
+  var vtop = '';
+  if (src === 'vps') {
+    var vkv = vistaKeys(), nvv = D.vps.filter(function (a) { return vkv.indexOf(vKey(a)) >= 0; }).length;
+    if (S.vp !== 'all' && S.vp !== 'vista') S.vp = 'all';
+    vtop = segHtml([['all', 'Todas · ' + D.vps.length], ['vista', '⭐ Mi vista · ' + nvv]], S.vp, 'vplat');
+    if (S.vp === 'vista') {
+      var edv = S.vEdit || !nvv;
+      vtop += '<div class="row" style="margin:0 4px 10px;align-items:center"><div class="lbl" style="text-transform:none;letter-spacing:.02em;line-height:1.4;flex:1">' + (edv ? 'Marca las cuentas que quieras ver juntas y pulsa Listo.' : 'Mostrando solo las cuentas de tu vista.') + '</div><button class="btn sm" data-a="' + (edv ? 'vdone' : 'vedit') + '">' + (edv ? 'Listo' : '✎ Elegir cuentas') + '</button></div>';
+      if (edv) {
+        var hq = '<h1 class="pt">' + title + '</h1>' + noteHtml() + vtop;
+        D.vps.forEach(function (a) { var on = vkv.indexOf(vKey(a)) >= 0; hq += '<div class="card click" data-a="vtog" data-k="' + enc(vKey(a)) + '" style="--ac:' + a.color + ';padding:12px 14px"><div class="row" style="align-items:center"><div class="nm" style="display:flex;align-items:center;gap:10px"><span style="font-size:18px;color:' + (on ? 'var(--blue)' : 'var(--dimmer)') + '">' + (on ? '☑' : '☐') + '</span>' + esc(a.name) + '</div><span class="mono d" style="font-size:11px">' + (a.number ? esc(a.number) : '') + '</span></div></div>'; });
+        return hq;
+      }
+      accs = D.vps.filter(function (a) { return vkv.indexOf(vKey(a)) >= 0; });
+    }
+  }
+  if (src === 'demo') {
+    var n4 = D.demo.filter(function (a) { return a.plat !== 'mt5'; }).length, n5 = D.demo.length - n4, vk = vistaKeys(), nv = D.demo.filter(function (a) { return vk.indexOf(vKey(a)) >= 0; }).length;
+    if (S.dp !== 'mt4' && S.dp !== 'mt5' && S.dp !== 'vista') S.dp = 'mt4';
+    vtop = segHtml([['mt4', 'MT4 · ' + n4], ['mt5', 'MT5 · ' + n5], ['vista', '⭐ Mi vista · ' + nv]], S.dp, 'dplat');
+    if (S.dp === 'vista') {
+      var editing = S.vEdit || !nv;
+      vtop += '<div class="row" style="margin:0 4px 10px;align-items:center"><div class="lbl" style="text-transform:none;letter-spacing:.02em;line-height:1.4;flex:1">' + (editing ? 'Marca las cuentas que quieras ver juntas y pulsa Listo.' : 'Mostrando solo las cuentas de tu vista.') + '</div><button class="btn sm" data-a="' + (editing ? 'vdone' : 'vedit') + '">' + (editing ? 'Listo' : '✎ Elegir cuentas') + '</button></div>';
+      if (editing) {
+        var hv = '<h1 class="pt">' + title + '</h1>' + noteHtml() + vtop;
+        [['mt4', 'MT4'], ['mt5', 'MT5']].forEach(function (pl) {
+          var L = D.demo.filter(function (a) { return (a.plat === 'mt5' ? 'mt5' : 'mt4') === pl[0]; });
+          if (!L.length) return;
+          hv += '<div class="sec" style="margin:14px 4px 6px">' + pl[1] + '</div>';
+          L.forEach(function (a) { var on = vk.indexOf(vKey(a)) >= 0; hv += '<div class="card click" data-a="vtog" data-k="' + enc(vKey(a)) + '" style="--ac:' + a.color + ';padding:12px 14px"><div class="row" style="align-items:center"><div class="nm" style="display:flex;align-items:center;gap:10px"><span style="font-size:18px;color:' + (on ? 'var(--blue)' : 'var(--dimmer)') + '">' + (on ? '☑' : '☐') + '</span>' + esc(a.name) + '</div><span class="mono d" style="font-size:11px">' + (a.number ? esc(a.number) : '') + '</span></div></div>'; });
+        });
+        return hv;
+      }
+      accs = D.demo.filter(function (a) { return vk.indexOf(vKey(a)) >= 0; });
+    } else {
+      accs = D.demo.filter(function (a) { return (a.plat === 'mt5' ? 'mt5' : 'mt4') === S.dp; });
+      if (!accs.length) return '<h1 class="pt">' + title + '</h1>' + noteHtml() + vtop + emptyHtml('📂', 'Sin cuentas ' + S.dp.toUpperCase(), S.dp === 'mt5' ? 'No hay archivos <b>EA_Trades_*.csv</b> en la carpeta <b>Csv demo pc MT5</b>. Si está con otro nombre, ponla en Ajustes › Demo PC MT5.' : 'No hay archivos <b>EA_Trades_*.csv</b> en la carpeta Demo PC.');
+    }
+  }
   var today = new Date(), net = 0, day = 0, nEA = 0, nIdle = 0;
-  accs.forEach(function (a) { net += a.net; day += dayPnl(a.trades, today); nEA += a.eas.length; a._idle = a.eas.filter(function (e) { return idle(e) > ALERT_DAYS; }).length; nIdle += a._idle; });
-  var h = '<h1 class="pt">' + title + '</h1>' + noteHtml();
+  accs.forEach(function (a) { net += a.net; day += dayPnl(a.trades, today); nEA += a.eas.length; a._idle = a.last ? calDays(a.last) : 0; if (a._idle > ALERT_DAYS) nIdle++; });
+  var h = '<h1 class="pt">' + title + '</h1>' + noteHtml() + vtop + fondBanner(accs);
   var nToday = 0; accs.forEach(function (a) { a.trades.forEach(function (t) { if (sameDay(t.close, today)) nToday++; }); });
   h += '<div class="card hero' + (day < 0 ? ' neg' : '') + '"><div class="lbl">P&amp;L total de hoy</div><div class="big ' + cl(day) + '" style="font-size:36px;margin:5px 0 2px;text-shadow:0 0 26px ' + (day < 0 ? 'rgba(255,93,120,.4)' : 'rgba(46,230,160,.4)') + '">' + money(day, 2) + '</div>' +
     '<div class="mono" style="font-size:12px;color:var(--dim)">' + DIAS[today.getDay()] + ' ' + today.getDate() + ' ' + MES[today.getMonth()] + ' · Net total <span class="' + cl(net) + '">' + money(net) + '</span></div>' +
-    '<div class="chips">' + chip(accs.length + ' cuentas', 'g') + chip(nEA + ' EAs') + chip(nToday + ' operaciones hoy', 'b') + (nIdle ? chip('⚠ ' + nIdle + ' sin operar', 'a') : '') + '</div></div>';
+    '<div class="chips">' + chip(accs.length + ' cuentas', 'g') + chip(nEA + ' EAs') + chip(nToday + ' operaciones hoy', 'b') + (nIdle ? chip('⚠ ' + nIdle + (nIdle === 1 ? ' cuenta sin operar' : ' cuentas sin operar'), 'a') : '') + '</div></div>';
   accs.forEach(function (a) {
     var d = dayPnl(a.trades, today);
-    h += '<div class="card click" data-a="acc" data-k="' + enc(a.id) + '" style="--ac:' + a.color + '"><div class="row"><div style="min-width:0"><div class="sub">' + (a.number ? 'Cuenta ' + esc(a.number) : esc(a.file)) + ' · ' + a.n + ' trades</div><div class="nm">' + esc(a.name) + '</div></div>' +
-      '<div style="text-align:right"><div class="lbl">Net P&amp;L</div><div class="big ' + cl(a.net) + '" style="font-size:21px">' + money(a.net) + '</div></div></div>' +
-      '<div class="grid3">' + mBox('Balance', a.balance ? money(a.balance, 0, true) : '—') + mBox('Hoy', money(d, 0), cl(d)) + mBox('Max DD', '-$' + fmt(a.maxdd), 'r') + '</div>' +
-      '<div class="chips">' + chip('Ret/DD ' + a.rdd.toFixed(2).replace('.', ','), 'a') + chip('WR ' + (a.wr * 100).toFixed(0) + '%') + (a._idle ? chip('⚠ ' + a._idle + ' sin operar', 'a') : '') + '</div></div>';
+    h += '<div class="card acx click" data-a="acc" data-k="' + enc(a.id) + '" style="--ac:' + a.color + '"><div class="row"><div style="min-width:0"><div class="sub">' + (a.number ? 'Cuenta ' + esc(a.number) : esc(a.file)) + ' · ' + a.n + ' trades</div><div class="nm">' + esc(a.name) + '</div></div>' +
+      '<div style="text-align:right"><div class="lbl">Net P&amp;L</div><div class="big ' + cl(a.net) + '" style="font-size:21px">' + money(a.net) + '</div></div></div>' + eqCurve(a) +
+      '<div class="grid3">' + mBoxA('Balance', a.balance ? money(a.balance, 0, true) : '—') + mBoxA('Hoy', money(d, 0), cl(d)) + mBoxA('Max DD', '-$' + fmt(a.maxdd), 'r') + '</div>' +
+      '<div class="chips">' + chip('Ret/DD ' + a.rdd.toFixed(2).replace('.', ','), 'a') + chip('WR ' + (a.wr * 100).toFixed(0) + '%') + (a._idle > ALERT_DAYS ? chip('⚠ ' + a._idle + (a._idle === 1 ? ' día' : ' días') + ' sin operar', a._idle >= 3 * ALERT_DAYS ? 'r' : 'a') : '') + fondChip(a) + (a.last && a._idle <= ALERT_DAYS && !fondInfo(a) ? chip('última op. hace ' + (a._idle === 0 ? 'hoy' : a._idle + ' d')) : '') + '</div></div>';
   });
   return h;
 }
@@ -754,7 +928,7 @@ function opsHtml(trades, withEA) {
 function vAcc(e) {
   var a = accBy(e.id); if (!a) return backBar('Cuenta', '') + emptyHtml('❓', 'Cuenta no encontrada', 'Vuelve atrás y actualiza.');
   var h = backBar(a.name, (a.number ? 'Cuenta ' + esc(a.number) + ' · ' : '') + a.eas.length + ' EAs · ' + a.n + ' trades', a.color) +
-    segHtml([['rend', 'Rendimiento'], ['mens', 'Mensual EAs'], ['ops', 'Operaciones']], e.tab, 'accTab');
+    segHtml([['rend', 'Rendimiento'], ['mens', 'Mensual'], ['ops', 'Operaciones']], e.tab, 'accTab') + fondBanner([a], true);
   if (e.tab === 'rend') {
     var d = dayPnl(a.trades, new Date());
     h += '<div class="card hero' + (a.net < 0 ? ' neg' : '') + '"><div class="row" style="align-items:center"><div class="lbl">Equity (P&amp;L acumulado)</div>' + chip(a.n + ' trades', 'b') + '</div><div class="big ' + cl(a.net) + '" style="font-size:32px;margin:4px 0 8px">' + money(a.net) + '</div>' + chartHtml(equity(a.trades), a.net < 0 ? '#ff5d78' : '#2ee6a0', span(a.trades)) + '</div>' +
@@ -784,11 +958,28 @@ function monthsBlock(byMonth, allMonths) {
     }).join('') + '</div>';
   }).join('');
 }
+/* Mensual de la CUENTA ENTERA: suma de todos los EAs de la cuenta, en $ y en % sobre el balance inicial */
+function accMonthCard(a, months) {
+  var bm = {}; a.eas.forEach(function (x) { Object.keys(x.byMonth).forEach(function (m) { bm[m] = (bm[m] || 0) + x.byMonth[m]; }); });
+  var tot = Object.keys(bm).reduce(function (s, k) { return s + bm[k]; }, 0);
+  var base = (a.balance != null && isFinite(a.balance)) ? a.balance - tot : 0, hasP = base > 0;
+  var pc = function (v) { return hasP ? (v >= 0 ? '+' : '-') + (Math.abs(v) / base * 100).toFixed(1).replace('.', ',') + '%' : ''; };
+  var years = {}; months.forEach(function (m) { var y = m.split('-')[0]; (years[y] = years[y] || []).push(m); });
+  var body = Object.keys(years).sort().map(function (yr) {
+    var yt = years[yr].reduce(function (s, m) { return s + (bm[m] || 0); }, 0);
+    return '<div class="yr"><span>' + yr + '</span><span class="' + cl(yt) + '">' + money(yt) + (hasP ? ' · ' + pc(yt) : '') + '</span></div><div class="mcells">' + years[yr].map(function (m) {
+      var v = bm[m], p = m.split('-'), l = MES[+p[1] - 1] + ' ' + p[0].slice(2);
+      return v == null ? '<div class="mc"><div class="ml">' + l + '</div><div class="mv d">—</div></div>' : '<div class="mc"><div class="ml">' + l + '</div><div class="mv ' + cl(v) + '">' + (v >= 0 ? '+' : '') + Math.round(v) + '</div>' + (hasP ? '<div class="mp ' + cl(v) + '">' + pc(v) + '</div>' : '') + '</div>';
+    }).join('') + '</div>';
+  }).join('');
+  return '<div class="card macc"><div class="row" style="align-items:center;margin-bottom:4px"><div class="mct">📊 Cuenta entera</div><div class="mono ' + cl(tot) + ' mtt">' + money(tot) + (hasP ? '<small>' + pc(tot) + '</small>' : '') + '</div></div>' + body +
+    '<div class="d" style="font-size:10px;margin-top:10px">Suma de todos los EAs de la cuenta · incluye los EAs que ya no están' + (hasP ? ' · % sobre el balance inicial' : '') + '</div></div>';
+}
 function mensualEAs(a) {
   var all = {}; a.eas.forEach(function (x) { Object.keys(x.byMonth).forEach(function (m) { all[m] = 1; }); });
   var months = Object.keys(all).sort();
   if (!months.length) return emptyHtml('📅', 'Sin datos mensuales', '');
-  return a.eas.map(function (x) {
+  return accMonthCard(a, months) + a.eas.map(function (x) {
     var tot = Object.keys(x.byMonth).reduce(function (s, k) { return s + x.byMonth[k]; }, 0);
     return '<div class="card" style="padding:12px"><div class="row" style="align-items:center;margin-bottom:4px"><div>' + eaBadge(x) + '<div style="margin-top:4px">' + eaTags(x, a) + '</div></div><span class="mono ' + cl(tot) + '" style="font-weight:600">' + money(tot) + '</span></div>' + monthsBlock(x.byMonth, months) + '</div>';
   }).join('');
@@ -917,7 +1108,7 @@ function pfCreate(name, ids, risk, base, src) {
   var p = { id: 'p' + Date.now().toString(36) + Math.floor(Math.random() * 99), name: name, ids: ids.slice(), risk: Object.assign({}, risk), base: base, src: src, created: Date.now() };
   PF.list.push(p); pfTouch(p); return p;
 }
-function eaRow(id, right, note) {
+function eaRowI(id, right, note) {
   var r = eaRef(id), x = r.x;
   return '<div class="ea" style="align-items:flex-start;cursor:default"><div class="in"><div class="t">' + eaBadge(x) + '</div><div style="margin-top:5px">' + eaTags(x, r.a) + (note || '') + '</div>' + eaBtns(x, '') + '</div>' + (right ? '<div style="text-align:right">' + right + '</div>' : '') + '</div>';
 }
@@ -1249,7 +1440,7 @@ function vFond() {
     (FD.rz.on ? fdInput('Margen de seguridad (% del límite DD)', 'fd.rz.mg') + '<div class="crow" style="display:block"><div class="cfgc">' + fdChip('Si lo supera: ' + (FD.rz.mode === 'burn' ? 'contar como quemada' : 'solo avisar'), 'fd.rz.mode', FD.rz.mode === 'burn') + '</div></div>' + fdInput('Ganancias recortadas (%)', 'fd.rz.w') + fdInput('Pérdidas alargadas (%)', 'fd.rz.l') : ''));
   if (p && p.ids.length) {
     h += '<div class="sec" style="margin:14px 4px 6px">⚖ Riesgo por EA ($ por trade)</div><div class="card" style="padding:2px 14px">' + p.ids.map(function (id) {
-      var n = eaTrades(id, FD.src).length; return eaRow(id, '<div class="lbl" style="font-size:9px;margin-bottom:3px">$ por trade</div><input class="ri" data-fr="' + esc(id) + '" type="number" inputmode="decimal" min="1" value="' + fdRisk(p, id) + '">', n ? '' : '<span class="tag r">sin datos</span>');
+      var n = eaTrades(id, FD.src).length; return eaRowI(id, '<div class="lbl" style="font-size:9px;margin-bottom:3px">$ por trade</div><input class="ri" data-fr="' + esc(id) + '" type="number" inputmode="decimal" min="1" value="' + fdRisk(p, id) + '">', n ? '' : '<span class="tag r">sin datos</span>');
     }).join('') + '</div>';
   }
   h += FD.run ? '<div class="card"><div id="fdProg" class="lbl" style="text-transform:none">' + esc(FD.prog || 'Simulando…') + '</div><div class="pbar"><i style="width:60%"></i></div></div>' : '<button class="btn pri" data-a="fdGo" style="margin-top:12px">📅 Simular mes a mes</button>';
@@ -1408,10 +1599,10 @@ function vFondAuto() {
       var open = FA.open === i;
       h += '<div class="card" style="padding:11px 13px"><div class="row click" data-a="faOpen" data-k="' + enc(i) + '" style="align-items:center"><div style="min-width:0"><div class="sub">#' + (i + 1) + ' · ' + o.m.length + ' EAs · ' + o.st.fin + ' pruebas · ' + (o.good ? '✔ pasa las pruebas' : '✖ no pasa') + '</div><div class="nm">' + o.m.map(function (x) { return x.E.id; }).sort().join(' · ') + '</div></div><div style="text-align:right">' + chip('✔ ' + f1(o.st.pass, 0) + '%', 'g') + '<div class="lbl" style="margin-top:4px;color:var(--red)">🔥 ' + f1(o.st.burn, 0) + '%</div></div></div>';
       if (open) {
-        h += '<div class="grid3" style="margin:8px 0 4px">' + mBox('Días medios', o.st.days ? Math.round(o.st.days) : '—', 'b') + mBox('Corr. media', o.cavg === null ? '—' : f1(o.cavg * 100, 0) + '%', 'p') + mBox('Estabilidad', o.ok ? f1(o.h[0].pass, 0) + '·' + f1(o.h[1].pass, 0) + '%' : 'pocos datos', o.ok ? 'g' : 'a') +
+        h += '<div style="margin-top:8px">' + resMetrics(o.m.map(function (x) { return x.E.id; }), (function () { var rk = {}; o.m.forEach(function (x) { rk[x.E.id] = x.r; }); return rk; })(), FAD.rmin, FD.src) + '</div><div class="grid3" style="margin:8px 0 4px">' + mBox('Días medios', o.st.days ? Math.round(o.st.days) : '—', 'b') + mBox('Corr. media', o.cavg === null ? '—' : f1(o.cavg * 100, 0) + '%', 'p') + mBox('Estabilidad', o.ok ? f1(o.h[0].pass, 0) + '·' + f1(o.h[1].pass, 0) + '%' : 'pocos datos', o.ok ? 'g' : 'a') +
           mBox('Monte Carlo', o.mcPct === undefined ? '—' : f1(o.mcPct * 100, 0) + '%', o.mcPct === undefined ? '' : o.mcPct * 100 >= FAD.passMC ? 'g' : 'r') + mBox('Sin ' + (o.bestId || '·'), o.nbPass === undefined ? '—' : f1(o.nbPass, 0) + '%', o.nbOk === false ? 'r' : 'g') + mBox('Mayor peso', o.m.length > 1 ? f1(o.shMax * 100, 0) + '%' : '—', o.shMax * 100 > FAD.shP && o.m.length >= 3 ? 'r' : 'a') + '</div>' +
           (o.good ? '' : '<div class="lbl" style="text-transform:none;margin:4px 2px;color:var(--red);line-height:1.5">' + o.why.map(function (w) { return '· ' + esc(w); }).join('<br>') + '</div>') +
-          '<div style="margin-top:8px">' + o.m.slice().sort(function (a, b) { return a.E.id < b.E.id ? -1 : 1; }).map(function (x) { return eaRow(x.E.id, '<span class="tag a">$' + fmt(x.r) + '</span>'); }).join('') + '</div>' + (FA.mc[i] ? mcHtml(FA.mc[i]) : '') +
+          '<div style="margin-top:8px">' + o.m.slice().sort(function (a, b) { return a.E.id < b.E.id ? -1 : 1; }).map(function (x) { return eaRowI(x.E.id, '<span class="tag a">$' + fmt(x.r) + '</span>'); }).join('') + '</div>' + (FA.mc[i] ? mcHtml(FA.mc[i]) : '') +
           '<div class="row" style="gap:8px;margin-top:10px"><button class="btn pri" style="flex:1;margin:0;padding:12px" data-a="faUse" data-k="' + enc(i) + '">Usar</button><button class="btn" style="flex:1;padding:12px" data-a="faSave" data-k="' + enc(i) + '">💾 Guardar</button><button class="btn" style="flex:1;padding:12px" data-a="faMC" data-k="' + enc(i) + '">🎲 MC</button></div>';
       }
       h += '</div>';
@@ -1426,8 +1617,8 @@ var PF = { list: [], remote: null, timer: null, dirty: false, status: '' };
 var PF_FILE = 'FGX_portafolios_movil.json';
 (function pfLocalLoad() { try { var v = JSON.parse(ls('tm_pf', 'null')); if (v && Array.isArray(v.list)) PF.list = v.list; } catch (e) {} })();
 function pfLocalSave() { lsSet('tm_pf', JSON.stringify({ list: PF.list })); }
-function pfLive() { return PF.list.filter(function (p) { return !p.deleted; }); }
-function pfBy(id) { return PF.list.filter(function (p) { return p.id === id && !p.deleted; })[0]; }
+function pfLive() { return PF.list.filter(function (p) { return !p.deleted; }).concat(D.libPorts || []); }
+function pfBy(id) { return pfLive().filter(function (p) { return p.id === id; })[0]; }
 function pfTouch(p) { p.updated = Date.now(); pfLocalSave(); PF.dirty = true; clearTimeout(PF.timer); PF.timer = setTimeout(function () { pfPush(true); }, 2500); }
 async function dsend(url, method, headers, body) {
   var h = { Authorization: 'Bearer ' + token }; for (var k in headers) h[k] = headers[k];
@@ -1499,10 +1690,18 @@ function pfCards(list) {
   var h = '';
   list.forEach(function (p) {
     var c = pfCalc(p, p.src || S.pfSrc), m = c.m, miss = p.ids.filter(function (id) { return !c.per[id].n; }).length;
-    h += '<div class="card click" data-a="pfOpen" data-k="' + enc(p.id) + '" style="padding:11px 13px"><div class="row" style="align-items:center"><div style="min-width:0"><div class="sub">' + p.ids.length + ' EAs · riesgo base $' + fmt(p.base) + (miss ? ' · ⚠ ' + miss + ' sin datos' : '') + '</div><div class="nm">' + esc(p.name) + '</div></div>' +
+    h += '<div class="card click" data-a="pfOpen" data-k="' + enc(p.id) + '" style="padding:11px 13px"><div class="row" style="align-items:center"><div style="min-width:0"><div class="sub">' + p.ids.length + ' EAs · riesgo base $' + fmt(p.base) + (miss ? ' · ⚠ ' + miss + ' sin datos' : '') + '</div><div class="nm wrap">' + esc(p.name) + '</div></div>' +
       '<div style="text-align:right"><div class="big ' + cl(m.net) + '" style="font-size:18px">' + money(m.net) + '</div><div class="lbl">Ret/DD ' + f1(m.rdd, 2) + '</div></div></div>' + (m.n > 1 ? '<div style="margin-top:6px">' + spark(equity(c.trades), m.net < 0 ? '#ff5d78' : '#2ee6a0') + '</div>' : '') + '</div>';
   });
   return h;
+}
+function resMetrics(ids, risk, base, defSrc) {
+  var src = S.resSrc || defSrc || 'sqx', c = pfCalc({ ids: ids, risk: risk || {}, base: base || 200 }, src), m = c.m;
+  var h = segHtml([['sqx', '📚 Métricas SQX'], ['demo', '🖥 Métricas Demo real']], src, 'resSrc');
+  if (!m.n) return h + '<div class="lbl" style="text-transform:none;padding:8px 4px">Sin operaciones en ' + (src === 'demo' ? 'Demo real' : 'SQX') + ' para estos EAs.</div>';
+  var pf = isFinite(m.pf) ? f1(m.pf, 2) : '∞';
+  return h + '<div class="card hero' + (m.net < 0 ? ' neg' : '') + '" style="padding-bottom:8px;margin:0 0 6px"><div class="row" style="align-items:center"><div class="lbl">Net P&amp;L · ' + (src === 'demo' ? 'Demo real' : 'Backtest SQX') + ' con estos riesgos</div>' + chip(m.n + ' trades', 'b') + '</div><div class="big ' + cl(m.net) + '" style="font-size:26px;margin:2px 0">' + money(m.net) + '</div>' + chartHtml(equity(c.trades), m.net < 0 ? '#ff5d78' : '#2ee6a0', span(c.trades)) + '</div>' +
+    '<div class="grid3" style="margin:0 0 4px">' + mBox('Ret/DD', f1(m.rdd, 2), 'a') + mBox('Max DD', '-$' + fmt(m.maxdd), 'r') + mBox('Win rate', (m.wr * 100).toFixed(0) + '%', m.wr >= .5 ? 'g' : 'r') + mBox('Prof. factor', pf, 'p') + mBox('Trades', m.n, 'b') + mBox('Racha actual', m.curTradeStreak + ' ✗', m.curTradeStreak ? 'r' : 'g') + '</div>';
 }
 function pfSegModes() { return '<div class="seg">' + [['man', '✋ Manuales'], ['au', '⚙ Automático'], ['lp', '🛡 Robustos']].map(function (i) { return '<button class="' + (S.pfMode === i[0] ? 'on' : '') + '" data-a="pfMode" data-k="' + enc(i[0]) + '">' + i[1] + '</button>'; }).join('') + '</div>'; }
 function vPorts() {
@@ -1514,7 +1713,8 @@ function vPorts() {
   h += segHtml([['demo', '🖥 Demo real'], ['sqx', '📚 Backtest SQX']], S.pfSrc, 'pfSrc') +
     '<div class="row" style="margin:0 4px 8px;align-items:center"><span class="lbl">' + list.length + ' portafolios</span>' + pfStat() + '</div>';
   if (!list.length) h += emptyHtml('🧩', 'Aún no tienes portafolios', 'Crea uno, añade EAs de la Librería o de tus cuentas y ponles el riesgo en $ por trade.');
-  return h + pfCards(list) + '<button class="btn pri" data-a="pfNew" style="margin-top:6px">＋ Nuevo portafolio</button>' + (PF.status === 'perm' ? '<button class="btn sec2" data-a="connect">🔗 Reconectar para dar permiso de guardado</button>' : '');
+  var lib = all.filter(function (p) { return p.kind === 'lib'; });
+  return h + pfCards(list) + (lib.length ? '<div class="sec" style="margin:16px 4px 2px">📚 De FGX Library (' + lib.length + ')</div><div class="lbl" style="text-transform:none;margin:0 4px 8px">Solo lectura: se actualizan solos cuando los cambias en el PC.</div>' + pfCards(lib) : '') + '<button class="btn pri" data-a="pfNew" style="margin-top:6px">＋ Nuevo portafolio</button>' + (PF.status === 'perm' ? '<button class="btn sec2" data-a="connect">🔗 Reconectar para dar permiso de guardado</button>' : '');
 }
 function cfgCard(title, body) { return '<div class="card" style="padding:6px 14px"><div class="sec" style="margin:8px 0 2px">' + title + '</div>' + body + '</div>'; }
 function discHtml(disc, key) {
@@ -1538,7 +1738,7 @@ function vAuto(saved) {
       var open = S.auOpen === i, mc = S.auMC && S.auMC[i];
       h += '<div class="card" style="padding:11px 13px"><div class="row click" data-a="auOpen" data-k="' + enc(i) + '" style="align-items:center"><div><div class="sub">#' + (i + 1) + ' · ' + o.ids.length + ' EAs · DD ' + money(o.dd, 0, true) + ' · corr. media ' + (o.corr === null ? '—' : f1(o.corr * 100, 0) + '%') + '</div><div class="nm">' + o.ids.join(' · ') + '</div></div><div style="text-align:right"><div class="big ' + cl(o.net) + '" style="font-size:18px">' + money(o.net) + '</div><div class="lbl">Ret/DD ' + f1(o.ratio, 2) + '</div></div></div>';
       if (open) {
-        h += '<div style="margin-top:8px">' + o.ids.map(function (id) { return eaRow(id, '<span class="tag a">$' + fmt(o.risk[id]) + '</span>'); }).join('') + '</div>' + (mc ? mcHtml(mc) : '') +
+        h += '<div style="margin-top:8px">' + resMetrics(o.ids, o.risk, AU.risk, S.auRes.src) + '</div><div class="sec" style="margin:10px 4px 4px">EAs y riesgo</div><div>' + o.ids.map(function (id) { return eaRowI(id, '<span class="tag a">$' + fmt(o.risk[id]) + '</span>'); }).join('') + '</div>' + (mc ? mcHtml(mc) : '') +
           '<div class="row" style="gap:8px;margin-top:10px"><button class="btn" style="flex:1;padding:12px" data-a="auMC" data-k="' + enc(i) + '">🎲 Monte Carlo</button><button class="btn pri" style="flex:1;margin:0" data-a="auSave" data-k="' + enc(i) + '">💾 Guardar</button></div>';
       }
       h += '</div>';
@@ -1568,11 +1768,11 @@ function vRobust(saved) {
       var open = S.lpOpen === i, lvl = o.pass ? 'g' : 'r';
       h += '<div class="card" style="padding:11px 13px"><div class="row click" data-a="lpOpen" data-k="' + enc(i) + '" style="align-items:center"><div style="min-width:0"><div class="sub">#' + (i + 1) + ' · ' + o.m.length + ' EAs · riesgo $' + fmt(o.m.reduce(function (a, x) { return a + x.r; }, 0)) + ' total</div><div class="nm">' + o.m.map(function (x) { return x.id; }).join(' · ') + '</div></div><div style="text-align:right">' + chip('MC ' + f1(o.pct * 100, 0) + '%', lvl) + '<div class="lbl" style="margin-top:4px">Ret/DD ' + f1(o.rd) + '</div></div></div>';
       if (open) {
-        h += '<div class="grid3" style="margin:8px 0 4px">' + mBox('DD histórico', money(o.ddHist, 0, true), 'r') + mBox('DD MC ' + MCD.conf + '%', money(o.dd95, 0, true), o.dd95 <= CAP * LP.dd / 100 ? 'g' : 'r') + mBox('Corr. media', o.cavg === null ? '—' : f1(o.cavg * 100, 0) + '%', 'b') +
+        h += '<div style="margin-top:8px">' + resMetrics(o.m.map(function (x) { return x.id; }), (function () { var rk = {}; o.m.forEach(function (x) { rk[x.id] = x.r; }); return rk; })(), LP.rmin, o.key === 'bt' ? 'sqx' : 'demo') + '</div><div class="grid3" style="margin:8px 0 4px">' + mBox('DD histórico', money(o.ddHist, 0, true), 'r') + mBox('DD MC ' + MCD.conf + '%', money(o.dd95, 0, true), o.dd95 <= CAP * LP.dd / 100 ? 'g' : 'r') + mBox('Corr. media', o.cavg === null ? '—' : f1(o.cavg * 100, 0) + '%', 'b') +
           mBox('Ret/DD SQX', o.rdB === null ? '—' : f1(o.rdB), 'p') + mBox('Ret/DD Demo', o.rdD === null ? '—' : f1(o.rdD), 'p') + mBox('Peor racha mensual', o.streak + ' m', o.streak > 3 ? 'r' : 'g') + '</div>' +
           '<div class="lbl" style="text-transform:none;margin:4px 2px">' + (o.halvesOk ? '✓ Las dos mitades del histórico son positivas' : '✗ Una mitad del histórico es negativa') + ' · ' + (o.nb.ok ? '✓ Aguanta sin ' + o.nb.id : '✗ Depende de ' + o.nb.id) + '</div>' +
           (o.warns.length ? '<div class="lbl" style="text-transform:none;margin:4px 2px;color:var(--gold)">⚠ ' + o.warns.map(esc).join(' · ') + '</div>' : '') +
-          '<div style="margin-top:8px">' + o.m.map(function (x) { return eaRow(x.id, '<span class="tag a">$' + fmt(x.r) + '</span>', x.warn.length ? '<span class="tag a">⚠</span>' : ''); }).join('') + '</div>' +
+          '<div style="margin-top:8px">' + o.m.map(function (x) { return eaRowI(x.id, '<span class="tag a">$' + fmt(x.r) + '</span>', x.warn.length ? '<span class="tag a">⚠</span>' : ''); }).join('') + '</div>' +
           '<div class="row" style="gap:8px;margin-top:10px"><button class="btn" style="flex:1;padding:12px" data-a="lpMC" data-k="' + enc(i) + '">🎲 Ver Monte Carlo</button><button class="btn pri" style="flex:1;margin:0" data-a="lpSave" data-k="' + enc(i) + '">💾 Guardar</button></div>' + (S.lpMC && S.lpMC[i] ? mcHtml(S.lpMC[i]) : '');
       }
       h += '</div>';
@@ -1586,7 +1786,7 @@ function vPort(e) {
   var p = pfBy(e.pid); if (!p) return backBar('Portafolio', '') + emptyHtml('❓', 'Portafolio no encontrado', '');
   var src = p.src || 'demo', c = pfCalc(p, src), m = c.m, tot = 0;
   p.ids.forEach(function (id) { tot += c.per[id].r; });
-  var h = backBar(p.name, p.ids.length + ' EAs · riesgo total $' + fmt(tot) + ' por trade', '#18b4ff', '') + '<div class="row" style="margin:0 4px 8px;align-items:center"><input id="pfName" class="srch" style="margin:0 8px 0 0;padding:9px 12px;font-size:13px" value="' + esc(p.name) + '">' + pfStat() + '</div>' +
+  var h = backBar(p.name, p.ids.length + ' EAs · riesgo total $' + fmt(tot) + ' por trade', '#18b4ff', '') + '<div class="row" style="margin:0 4px 8px;align-items:center"><input id="pfName" class="srch"' + (p.ro ? ' disabled' : '') + ' style="margin:0 8px 0 0;padding:9px 12px;font-size:13px" value="' + esc(p.name) + '">' + pfStat() + '</div>' +
     segHtml([['sqx', '📚 Métricas SQX'], ['demo', '🖥 Métricas Demo real']], src, 'pfSrcD');
   if (!p.ids.length) h += emptyHtml('🧩', 'Portafolio vacío', 'Añade EAs de la Librería o de tus cuentas.');
   else if (!m.n) h += emptyHtml(src === 'demo' ? '🖥' : '📚', 'Sin datos en ' + (src === 'demo' ? 'Demo real' : 'SQX'), 'Ninguno de estos EAs tiene operaciones en esta fuente.');
@@ -1596,14 +1796,17 @@ function vPort(e) {
       '<div class="grid3" style="margin:0 0 4px">' + mBox('Ret/DD', m.rdd.toFixed(2).replace('.', ','), 'a') + mBox('Max DD', '-$' + fmt(m.maxdd), 'r') + mBox('Win rate', (m.wr * 100).toFixed(0) + '%', m.wr >= .5 ? 'g' : 'r') + mBox('Prof. factor', pf, 'p') + mBox('Trades', m.n, 'b') + mBox('Racha actual', m.curTradeStreak + ' ✗', m.curTradeStreak ? 'r' : 'g') + '</div>';
   }
   if (m.n >= 20) h += '<button class="btn" style="margin-top:8px" data-a="pfMC">🎲 Monte Carlo de este portafolio</button>' + (S.pfMC && S.pfMC[p.id + ':' + src] ? mcHtml(S.pfMC[p.id + ':' + src]) : '');
-  h += '<div class="row" style="align-items:center;margin:12px 4px 6px;gap:8px"><div class="sec" style="margin:0">Riesgo por EA ($ por trade)</div><div style="display:flex;gap:6px;align-items:center"><input id="pfBase" class="ri" type="number" inputmode="decimal" min="1" value="' + p.base + '"><button class="btn sm" data-a="pfBaseAll">A todos</button></div></div>';
+  h += '<div class="row" style="align-items:center;margin:12px 4px 6px;gap:8px"><div class="sec" style="margin:0">Riesgo por EA ($ por trade)</div><div style="display:flex;gap:6px;align-items:center"><input id="pfBase" class="ri"' + (p.ro ? ' disabled' : '') + ' type="number" inputmode="decimal" min="1" value="' + p.base + '">' + (p.ro ? '' : '<button class="btn sm" data-a="pfBaseAll">A todos</button>') + '</div></div>';
   if (p.ids.length) h += '<div class="card" style="padding:2px 14px">' + p.ids.map(function (id) {
     var r = eaRef(id), x = r.x, n = c.per[id].n;
     return '<div class="ea" style="align-items:flex-start;cursor:default"><div class="in"><div class="t">' + eaBadge(x) + '</div><div style="margin-top:5px">' + eaTags(x, r.a) + (n ? '' : '<span class="tag r">sin datos</span>') + '</div>' + eaBtns(x, '') + '</div>' +
-      '<div style="text-align:right"><div class="lbl" style="font-size:9px;margin-bottom:3px">$ por trade</div><input class="ri" data-rk="' + esc(id) + '" type="number" inputmode="decimal" min="1" value="' + c.per[id].r + '"></div><button class="rm" data-a="pfRm" data-k="' + enc(id) + '" aria-label="Quitar">✕</button></div>';
+      '<div style="text-align:right"><div class="lbl" style="font-size:9px;margin-bottom:3px">$ por trade</div><input class="ri" data-rk="' + esc(id) + '"' + (p.ro ? ' disabled' : '') + ' type="number" inputmode="decimal" min="1" value="' + c.per[id].r + '"></div>' + (p.ro ? '' : '<button class="rm" data-a="pfRm" data-k="' + enc(id) + '" aria-label="Quitar">✕</button>') + '</div>';
   }).join('') + '</div>';
+  if (p.ro) h += '<div class="lbl" style="text-transform:none;margin:12px 4px 6px;line-height:1.5">📚 Portafolio de FGX Library · solo lectura (riesgo $' + fmt(p.base) + ' por EA salvo el que tenga fijado en la Library).</div><button class="btn pri" data-a="pfCopy">📋 Copiar a editable</button>';
+  else {
   h += '<div class="row" style="gap:8px;margin-top:12px"><button class="btn" style="flex:1;padding:13px" data-a="pfAdd">＋ Añadir EA</button><button class="btn pri" style="flex:1;margin:0" data-a="pfSave">💾 Guardar ahora</button></div>' +
-    '<button class="btn sec2" style="margin-top:10px;color:' + (S.delArm === p.id ? '#ff5d78' : 'var(--dim)') + '" data-a="pfDel">' + (S.delArm === p.id ? '⚠ Toca otra vez para eliminar' : '🗑 Eliminar portafolio') + '</button>';
+      '<button class="btn sec2" style="margin-top:10px;color:' + (S.delArm === p.id ? '#ff5d78' : 'var(--dim)') + '" data-a="pfDel">' + (S.delArm === p.id ? '⚠ Toca otra vez para eliminar' : '🗑 Eliminar portafolio') + '</button>';
+    }
   return h;
 }
 function pkIds() { var set = {}; Object.keys(D.sqx).forEach(function (k) { set[k] = 1; }); allAccs().forEach(function (a) { a.eas.forEach(function (x) { if (x.sid) set[x.sid] = 1; }); }); return Object.keys(set); }
@@ -1757,7 +1960,7 @@ function vSid(e) {
     h += '<div class="grid3" style="margin:0">' + mBox('Trades', m.n, 'b') + mBox('Win rate', (m.wr * 100).toFixed(1).replace('.', ',') + '%', m.wr >= .5 ? 'g' : 'r') + mBox('Prof. factor', pf, 'p') +
       mBox('Max DD', '-$' + fmt(m.maxdd), 'r') + mBox('Ret/DD', m.rdd.toFixed(2).replace('.', ','), 'a');
     if (e.src === 'demo') {
-      var di = m.last ? Math.floor((Date.now() - m.last) / 86400000) : 9999;
+      var di = m.last ? calDays(m.last) : 9999;
       h += mBox('Días sin op.', di > 9000 ? '—' : di, di > ALERT_DAYS ? 'r' : 'g') + mBox('Largos', m.buys, 'g') + mBox('Cortos', m.sells, 'r') + mBox('Racha actual', m.curTradeStreak + ' ✗', m.curTradeStreak ? 'r' : 'g');
     } else {
       h += mBox('Racha máx.', sq.maxStreak + ' ✗', 'r') + mBox('Racha media', sq.avgStreak.toFixed(1).replace('.', ','), 'a') + mBox('Meses neg. máx.', sq.maxMonthStreak, 'r') + mBox('Desde', trades.length ? trades[0].close.getFullYear() : '—', 'b');
@@ -1928,6 +2131,315 @@ function vRanking() {
   return h;
 }
 
+
+/* ---------- Copiador (lee la carpeta FGX Copier de Drive; solo lectura) ---------- */
+D.cop = null;
+function evDate(sec) { var d = new Date(sec * 1000); return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), d.getUTCHours(), d.getUTCMinutes(), d.getUTCSeconds()); }
+function parseEvFile(res, name, txt, mt) {
+  var m = /^ev_(\d+)_(.+)\.txt$/i.exec(name); if (!m) return;
+  res.hb = res.hb || {}; var hb = res.hb[m[1] + '|' + m[2]] = { m: mt || 0, st: 'RUN', t: 0 };
+  res.names = res.names || {}; res.mothers = res.mothers || {};
+  String(txt).split(/\r?\n/).forEach(function (ln) {
+    var p = ln.split('|');
+    if (p[0] === 'HB') { hb.st = p[2] === 'STOP' ? 'STOP' : 'RUN'; hb.t = +p[1] || 0; return; }
+    if (p[0] === 'FGXEV' && p.length >= 4) { res.names[m[1] + '|' + m[2]] = p.slice(3).join('|'); if (m[2] === 'master') res.mothers[m[1]] = { ch: m[1], login: p[2], name: p.slice(3).join('|') }; return; }
+    if (p[0] !== 'EV' || p.length < 8) return;
+    res.ev.push({ ch: m[1], who: m[2], key: p[1], sev: /lotes incoherentes/i.test(p.slice(7).join('|')) ? 'I' : p[2], cnt: +p[3] || 1, t1: evDate(+p[4]), t2: evDate(+p[5]), tg: +p[6] || 0, txt: p.slice(7).join('|') });
+  });
+}
+function parseHistFile(txt, ch) {
+  var lines = String(txt).replace(/^﻿/, '').split(/\r?\n/).filter(function (l) { return l.trim(); });
+  if (lines.length < 2) return [];
+  var h = lines[0].split(',');
+  var out = [];
+  for (var i = 1; i < lines.length; i++) { var c = lines[i].split(','), o = { ch: ch }; h.forEach(function (k, j) { o[k.trim()] = (c[j] || '').trim(); }); out.push(o); }
+  return out;
+}
+function copBuild(rows, ch) {
+  var ops = {};
+  rows.forEach(function (r) {
+    var k = r.ch + '|' + r.login + '|' + r.mother_ticket;
+    var o = ops[k] || (ops[k] = { ch: r.ch, login: r.login, name: r.name, m: r.mother_ticket, r: r.recv_ticket, sym: r.symbol, type: r.type, lotsR: 0, lotsM: 0, pM: 0, pR: 0, delay: null, riskM: 0, riskR: 0, ea: '', tOpen: null, tClose: null, cPx: 0, pf: null, reason: '' });
+    if (r.name) o.name = r.name;
+    if (r.kind === 'O') {
+      o.sym = r.symbol; o.type = r.type; o.lotsR = +r.lots_recv || 0; o.lotsM = +r.lots_mother || 0; o.pM = +r.price_mother || 0; o.pR = +r.price_recv || 0;
+      o.delay = r.delay_ms === '' ? null : +r.delay_ms; o.riskM = +r.risk_mother || 0; o.riskR = +r.risk_recv || 0; o.tOpen = parseDate(r.time_local); o.ea = String(r.ea || '').replace(/\./g, '_');
+    } else if (r.kind === 'C') {
+      o.tClose = parseDate(r.time_local); o.cPx = +r.close_price || 0; o.pf = +r.profit || 0; o.reason = r.reason || '';
+      /* el receptor no pudo leer el cierre real: el resultado es un relleno, no un dato */
+      o.nodata = /sin datos/i.test(o.reason) || (/^\?/.test(o.reason) && !o.cPx);
+      if (o.nodata) { o.pf = null; o.reason = o.reason.replace(/\(sin datos\)/i, '').replace(/^\?$/, ''); }
+      if (!o.tOpen) { o.sym = r.symbol; o.type = r.type; o.lotsR = +r.lots_recv || 0; o.riskM = +r.risk_mother || 0; o.riskR = +r.risk_recv || 0; }
+    }
+  });
+  return Object.keys(ops).map(function (k) { return ops[k]; }).sort(function (a, b) { return ((a.tClose || a.tOpen || 0) - (b.tClose || b.tOpen || 0)); });
+}
+async function loadCop(co) {
+  var res = { ev: [], ops: [], files: 0, names: {}, mothers: {}, hb: {}, live: !co };
+  try {
+    var id = F.cop;
+    if (!id) {
+      var c = await kvGet('copid');
+      if (c) id = c;
+      else if (!co) {
+        var q = encodeURIComponent("name='FGX Copier' and mimeType='application/vnd.google-apps.folder' and trashed=false");
+        var r = await dget('https://www.googleapis.com/drive/v3/files?q=' + q + '&fields=files(id,name)&supportsAllDrives=true&includeItemsFromAllDrives=true');
+        var j = await r.json(); if (j.files && j.files.length) { id = j.files[0].id; kvSet('copid', id); }
+      }
+    }
+    if (!id) return res;
+    var files = (await listFolder(id, co)).filter(function (f) { return /^(ev|hist)_/i.test(f.name); });
+    res.files = files.length;
+    var rows = [];
+    await pool(files, 6, async function (f) {
+      var t = await fileText(f, co); if (t == null) return;
+      if (/^ev_/i.test(f.name)) parseEvFile(res, f.name, t, Date.parse(f.modifiedTime)); else { var hm = /^hist_(\d+)_/i.exec(f.name); rows = rows.concat(parseHistFile(t, hm ? hm[1] : '1')); }
+    });
+    res.ops = copBuild(rows);
+  } catch (e) { if (e.auth) throw e; D.warn.push('Copiador: ' + e.message); }
+  return res;
+}
+function copWho(e) { if (e.who === 'master') return ((D.cop.mothers[e.ch] || {}).name || 'Madre') + ' · canal ' + e.ch; var r = copRecvs().filter(function (x) { return x.ch === e.ch && x.login === e.who; })[0]; return (r ? r.name : e.who) + ' · canal ' + e.ch; }
+function copEvTitle(e) {
+  var k = e.key;
+  if (/^UNCL_/.test(k)) return e.sev === 'I' ? 'Resuelto · copia cerrada' : 'Copia sin cerrar';
+  if (/^RES_/.test(k)) return 'Resuelto · copia cerrada';
+  if (/^SYM_/.test(k)) return 'Símbolo no encontrado'; if (/^SMALL_/.test(k)) return 'Lote por debajo del mínimo';
+  if (/^ERR_/.test(k)) return 'Copia fallida'; if (/^GIVEUP_/.test(k)) return 'Reintentos agotados';
+  if (/^DOWN_/.test(k)) return 'Receptor sin latido'; if (/^UP_/.test(k)) return 'Reconectado';
+  if (/^STALE/.test(k)) return e.sev === 'E' ? 'Madre sin señal' : 'Madre sin señal (recuperada)'; if (k === 'LAG') return 'Emisor ocupado'; return 'Aviso';
+}
+function copEvColor(e) { if (e.sev === 'E') return 'var(--red)'; if (e.sev === 'W') return 'var(--gold)'; return /^(UNCL_|RES_)/.test(e.key) ? 'var(--green)' : 'var(--blue)'; }
+function copAgo(d) { if (!d) return '—'; var s = Math.max(0, (Date.now() - d) / 1000); if (s < 90) return 'hace ' + Math.round(s) + ' s'; if (s < 5400) return 'hace ' + Math.round(s / 60) + ' min'; if (s < 129600) return 'hace ' + Math.round(s / 3600) + ' h'; return 'hace ' + Math.round(s / 86400) + ' d'; }
+function copHm(d) { return d ? pad(d.getHours()) + ':' + pad(d.getMinutes()) : '—'; }
+function copDm(d) { var M = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic']; return d ? d.getDate() + ' ' + M[d.getMonth()] : '—'; }
+function copBadge() { var b = document.getElementById('copBadge'); if (!b) return; var n = copNew(); b.hidden = !n; b.textContent = n > 9 ? '9+' : n; }
+function sgn(n, d) { return (n < 0 ? '-' : '+') + '$' + fmt(Math.abs(n), d || 0); }
+function cl(n) { return n < 0 ? 'r' : 'g'; }
+function copRangeOk(d) {
+  if (!d) return false; var n = new Date(), r = S.copRange || 'mes';
+  if (r === 'todo') return true; if (r === 'hoy') return sameDay(d, n); if (r === 'sem') return n - d < 7 * 864e5;
+  return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth();
+}
+/* ---- Copiador (mismo contenido que la pestaña Copiador de FGX Library, en formato móvil) ---- */
+var COP_COLS = ['#18b4ff', '#2ee6a0', '#e6b84a', '#ff5d78', '#b48cff', '#48cae4'];
+/* La madre de un canal: su cuenta (por número de login) y sus operaciones por ticket (del CSV de la cuenta madre) */
+function copMotherAcc(ch) { var mo = ((D.cop && D.cop.mothers) || {})[ch]; if (!mo) return null; return allAccs().filter(function (x) { return String(x.number) === String(mo.login); })[0] || null; }
+function copMother(o) {
+  var key = (D.updated ? +D.updated : 0) + ':' + allAccs().length;
+  if (!D._mti || D._mtk !== key) { D._mti = {}; D._mtk = key; }
+  var ma = copMotherAcc(o.ch), ck = o.ch;
+  if (ma) {
+    if (!D._mti[ck]) { var m = {}; (ma.trades || []).forEach(function (t) { if (t.ticket) m[t.ticket] = t; }); D._mti[ck] = m; }
+    var t = D._mti[ck][o.m]; return t ? { t: t, a: ma } : null;
+  }
+  return null;
+}
+function copSid(o) { if (o.ea) return o.ea; var mt = copMother(o); return mt && mt.t.sid ? mt.t.sid : ''; }
+/* La copia se dimensiona por riesgo en dólares, no por lotes: la madre se escala por la razón de riesgos */
+function copScale(o) { if (o.riskM > 0 && o.riskR > 0) return o.riskR / o.riskM; var m = copMother(o); return m && m.t.lots > 0 && o.lotsR > 0 ? o.lotsR / m.t.lots : 0; }
+function copMNet(o) { var m = copMother(o); return m && o.tClose && o.pf != null && copScale(o) > 0 ? m.t.pnl * copScale(o) : null; }
+function copCost(o) { var mn = copMNet(o); return mn == null ? null : o.pf - mn; }
+function copSame(o) { return !(o.riskM > 0) || Math.abs(o.riskR - o.riskM) <= o.riskM * 0.05; }
+function copAdv(o) { return o.pM && o.pR ? (/BUY/i.test(o.type) ? o.pR - o.pM : o.pM - o.pR) : null; }
+function copAvg(a) { return a.length ? a.reduce(function (s, v) { return s + v; }, 0) / a.length : null; }
+function copF1(v, d) { return v == null ? '—' : (v < 0 ? '-' : '') + fmt(Math.abs(v), d || 0); }
+var COP_SEEN = null;
+function copSeenSet() { if (!COP_SEEN) { try { COP_SEEN = new Set(JSON.parse(ls('tm_cop_seen2', '[]'))); } catch (e) { COP_SEEN = new Set(); } } return COP_SEEN; }
+function copSaveSeen() { lsSet('tm_cop_seen2', JSON.stringify(Array.from(copSeenSet()).slice(-800))); }
+function copEvKey(e) { return e.key + '@' + (+e.t2); }
+function copEvOpen(e) { return !copSeenSet().has(copEvKey(e)) && !(+ls('tm_cop_seen', '0') >= +e.t2); }
+function copNew() { return ((D.cop && D.cop.ev) || []).filter(function (e) { return e.sev !== 'I' && copEvOpen(e); }).length; }
+function copSel(o) { return (!S.copCh || o.ch === S.copCh) && (!S.copAcc || (o.ch + '|' + o.login) === S.copAcc); }
+function copRecvs() {
+  var o = {}, c = D.cop || { ops: [], ev: [] };
+  c.ops.forEach(function (x) { o[x.ch + '|' + x.login] = { key: x.ch + '|' + x.login, ch: x.ch, login: x.login, name: x.name || x.login }; });
+  c.ev.forEach(function (e) { if (e.who !== 'master' && !o[e.ch + '|' + e.who]) o[e.ch + '|' + e.who] = { key: e.ch + '|' + e.who, ch: e.ch, login: e.who, name: e.who }; });
+  Object.keys(c.names || {}).forEach(function (k) { var p = k.split('|'); if (p[1] === 'master') return; if (!o[k]) o[k] = { key: k, ch: p[0], login: p[1], name: c.names[k] }; else o[k].name = c.names[k]; });
+  return Object.keys(o).map(function (k) { return o[k]; }).filter(function (r) { return !S.copCh || r.ch === S.copCh; }).sort(function (a, b) { return (a.ch + a.name).localeCompare(b.ch + b.name, 'es', { numeric: true }); });
+}
+function copChannels() { var c = D.cop, s = {}; Object.keys(c.mothers || {}).forEach(function (k) { s[k] = 1; }); c.ops.forEach(function (o) { s[o.ch] = 1; }); Object.keys(c.names || {}).forEach(function (k) { s[k.split('|')[0]] = 1; }); return Object.keys(s).sort(function (a, b) { return (+a - +b) || (a < b ? -1 : 1); }); }
+function copOpenAll() { return D.cop.ops.filter(function (o) { return copSel(o) && !o.tClose; }); }
+function copOps() { return D.cop.ops.filter(function (o) { return copSel(o) && copRangeOk(o.tClose || o.tOpen); }); }
+function copHbMin() { return Math.max(2, +ls('tm_cop_hb', '4') || 4); }
+function copHbOff() { return ls('tm_cop_hboff', '0') === '1'; }
+function copHbAge(ch, who) { var h = ((D.cop || {}).hb || {})[ch + '|' + who]; if (!h || !h.t || !h.m || !D.cop.live) return null; return Math.max(0, (Date.now() - h.m) / 60000); }
+function copAgoMin(m) { return m < 90 ? Math.round(m) + ' min' : m < 2880 ? Math.round(m / 60) + ' h' : Math.round(m / 1440) + ' d'; }
+function copMotherSt(ch) {
+  if (copHbOff()) return null; var h = ((D.cop || {}).hb || {})[ch + '|master']; if (!h || !h.t) return null; var a = copHbAge(ch, 'master'); if (a == null) return null;
+  if (h.st === 'STOP') return ['er', 'Madre parada hace ' + copAgoMin(a)];
+  return a > copHbMin() ? ['er', 'Madre sin datos hace ' + copAgoMin(a)] : null;
+}
+function copRxStatus(r) {
+  if (!copHbOff()) {
+    var ms = copMotherSt(r.ch); if (ms) return ms;
+    var h = ((D.cop || {}).hb || {})[r.ch + '|' + r.login];
+    if (h && h.t) { var a = copHbAge(r.ch, r.login); if (a != null) { if (h.st === 'STOP') return ['er', 'Terminal cerrada hace ' + copAgoMin(a)]; if (a > copHbMin()) return ['er', 'Sin latido hace ' + copAgoMin(a)]; } }
+  }
+  var c = D.cop, evs = c.ev.filter(function (e) { return (!S.copCh || e.ch === S.copCh) && (e.who === r.login || e.key.indexOf('DOWN_' + r.login + '_') === 0 || e.key.indexOf('UP_' + r.login + '_') === 0); });
+  var du = evs.filter(function (e) { return /^(DOWN|UP)_/.test(e.key); }).sort(function (a, b) { return b.t2 - a.t2; })[0];
+  if (du && /^DOWN_/.test(du.key)) return ['er', 'Sin latido'];
+  var n = new Date(), rec = evs.filter(function (e) { return e.sev !== 'I' && !/^DOWN_/.test(e.key) && copEvOpen(e) && n - e.t2 < 3600e3; });
+  return rec.length ? ['wa', 'Avisos recientes'] : ['ok', 'En línea'];
+}
+function copBtns(sid) {
+  if (!sid) return '';
+  var hasSqx = !!(D.sqx[sid] && D.sqx[sid].s), hasDemo = !!eaInst(sid).length;
+  return '<div class="eb" style="margin-top:5px"><button class="btn sm" data-a="vsid" data-k="' + enc([sid, 'sqx', '']) + '"' + (hasSqx ? '' : ' disabled title="Sin CSV de SQX"') + '>📚 SQX</button><button class="btn sm" data-a="vsid" data-k="' + enc([sid, 'demo', '', '']) + '"' + (hasDemo ? '' : ' disabled title="Sin operaciones en Demo real"') + '>🖥 Demo real</button></div>';
+}
+function copOpTitle(o) { var sid = copSid(o); return copDm(o.tClose || o.tOpen) + ' · ' + esc(o.sym) + ' ' + (o.type === 'BUY' ? 'Buy' : 'Sell') + (sid ? ' · ' + esc(sid.replace(/_/g, '.')) : ' · manual'); }
+function copLine(series, cols) {
+  var W = 300, H = 120, all = []; series.forEach(function (s) { s.forEach(function (p) { all.push(p[1]); }); });
+  if (!all.length) return '<div class="d" style="font-size:12px;padding:18px 0;text-align:center">Sin datos en este periodo</div>';
+  all.push(0); var mn = Math.min.apply(null, all), mx = Math.max.apply(null, all); if (mx === mn) mx = mn + 1;
+  var ts = []; series.forEach(function (s) { s.forEach(function (p) { ts.push(+p[0]); }); }); var t0 = Math.min.apply(null, ts), t1 = Math.max.apply(null, ts); if (t1 === t0) t1 = t0 + 1;
+  var X = function (t) { return ((t - t0) / (t1 - t0) * (W - 4) + 2).toFixed(1); }, Y = function (v) { return (H - 8 - (v - mn) / (mx - mn) * (H - 16)).toFixed(1); };
+  var o = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;display:block;margin-top:8px"><line x1="0" x2="' + W + '" y1="' + Y(0) + '" y2="' + Y(0) + '" stroke="rgba(210,225,245,.3)" stroke-dasharray="3 4"/>';
+  series.forEach(function (s, i) { if (s.length) o += '<polyline points="' + s.map(function (p) { return X(+p[0]) + ',' + Y(p[1]); }).join(' ') + '" fill="none" stroke="' + cols[i % cols.length] + '" stroke-width="2"/>'; });
+  return o + '</svg>';
+}
+function copBars(vals, labs, col) {
+  var W = 300, H = 90, n = vals.length, mx = Math.max.apply(null, vals.concat([1])), bw = W / n, o = '<svg viewBox="0 0 ' + W + ' ' + (H + 14) + '" style="width:100%;height:auto;display:block;margin-top:8px">';
+  vals.forEach(function (v, i) { var bh = (H - 6) * v / mx; o += '<rect x="' + (i * bw + 2).toFixed(1) + '" y="' + (H - bh).toFixed(1) + '" width="' + (bw - 4).toFixed(1) + '" height="' + Math.max(bh, 0.5).toFixed(1) + '" rx="2" fill="' + col + '" opacity=".85"/><text x="' + (i * bw + bw / 2).toFixed(1) + '" y="' + (H + 11) + '" fill="#55657d" font-size="7" text-anchor="middle">' + esc(labs[i]) + '</text>'; });
+  return o + '</svg>';
+}
+function vCop() {
+  var nAv = copNew(), tab = S.copTab || 'res';
+  var h = '<h1 class="pt">Copiador</h1>' + segHtml([['res', 'Resumen'], ['cos', 'Coste'], ['cal', 'Calidad'], ['seg', 'Seguim.'], ['av', 'Avisos' + (nAv ? ' ' + nAv : '')]], tab, 'copTab');
+  if (!D.cop || (!D.cop.files && !D.cop.ops.length && !D.cop.ev.length)) {
+    return h + emptyHtml('🔁', 'Aún no hay datos del copiador', 'Aquí aparecerán las copias y los avisos cuando los EAs escriban en la carpeta <b>FGX Copier</b> de tu Drive. Ejecuta <b>Enlazar_Drive.bat</b> en el VPS y pulsa Actualizar.');
+  }
+  return h + (tab === 'res' ? vCopRes() : tab === 'cos' ? vCopCos() : tab === 'cal' ? vCopCal() : tab === 'seg' ? vCopSeg() : vCopAv());
+}
+function copFilters(withRx) {
+  var h = '', chs = copChannels(), rs = copRecvs(), c = D.cop;
+  if (chs.length > 1) h += '<div class="fil"><button class="' + (!S.copCh ? 'on' : '') + '" data-a="copCh" data-k="' + enc('') + '">Todos los canales</button>' + chs.map(function (k) { var m = (c.mothers || {})[k]; return '<button class="' + (S.copCh === k ? 'on' : '') + '" data-a="copCh" data-k="' + enc(k) + '">Canal ' + esc(k) + (m ? ' · ' + esc(m.name) : '') + '</button>'; }).join('') + '</div>';
+  h += segHtml([['hoy', 'Hoy'], ['sem', '7 días'], ['mes', 'Este mes'], ['todo', 'Todo']], S.copRange || 'mes', 'copRange');
+  if (withRx && rs.length > 1) h += '<div class="fil"><button class="' + (!S.copAcc ? 'on' : '') + '" data-a="copAcc" data-k="' + enc('') + '">Todos los receptores</button>' + rs.map(function (r) { return '<button class="' + (S.copAcc === r.key ? 'on' : '') + '" data-a="copAcc" data-k="' + enc(r.key) + '">' + esc(r.name) + '</button>'; }).join('') + '</div>';
+  return h;
+}
+function copCard(k, v, c, s) { return '<div class="card" style="margin:0"><div class="sub">' + k + '</div><div class="big ' + (c || '') + '" style="font-size:22px">' + v + '</div>' + (s ? '<div class="cdet" style="margin-top:3px">' + s + '</div>' : '') + '</div>'; }
+function copRow(o, detail) {
+  var sid = copSid(o), cs = copCost(o), flag = (o.delay != null && o.delay >= 500), open = S.copOpen === (o.ch + '|' + o.login + '|' + o.m);
+  var sub = esc(o.name || o.login) + (o.delay != null ? ' · ' + o.delay + ' ms' : '') + (o.riskM ? ' · riesgo ' + Math.round(o.riskM) + '/' + Math.round(o.riskR) : '') + (o.tClose ? '' : ' · abierta');
+  var stale = !o.tClose && !!copMother(o);   /* la madre ya cerró y la copia sigue abierta */
+  var right = o.tClose ? (o.nodata ? '<span class="a">sin datos</span><br><span class="d">cierre no leído</span>' : '<span class="' + cl(o.pf) + '">' + sgn(o.pf, 0) + '</span>' + (cs != null ? '<br><span class="d">coste ' + sgn(cs, 0) + '</span>' : '')) : (stale ? '<span class="r">⚠ abierta</span><br><span class="d">la madre ya cerró</span>' : '<span class="a">abierta</span>');
+  var h = '<div class="ctr' + (flag ? ' can' : '') + '"' + (detail ? ' data-a="copOpen" data-k="' + enc(o.ch + '|' + o.login + '|' + o.m) + '" style="cursor:pointer"' : '') + '><div class="l"><b>' + copOpTitle(o) + '</b><span class="d">' + sub + '</span></div><div class="r2">' + right + '</div></div>';
+  if (sid) h += copBtns(sid);
+  if (detail && open) {
+    var a = copAdv(o), m = copMother(o), row = function (k, v) { return '<div class="ctr" style="padding:3px 0;border:0"><div class="l d">' + k + '</div><div class="r2">' + v + '</div></div>'; };
+    h += '<div class="card" style="margin:8px 0;border-color:rgba(24,180,255,.4)"><div class="sub">Madre</div>' + row('Ticket', '#' + esc(o.m)) + row('Apertura', o.tOpen ? copDm(o.tOpen) + ' ' + copHm(o.tOpen) : '—') + row('Precio', o.pM ? fmt(o.pM, 2) : '—') + row('Lotes', o.lotsM ? fmt(o.lotsM, 2) : (m ? fmt(m.t.lots, 2) : '—')) + row('Riesgo', o.riskM ? '$' + fmt(o.riskM) : '—') + row('P&L neto', m ? sgn(m.t.pnl, 2) : 'sin CSV de la madre') +
+      '<div class="sub" style="margin-top:8px">Copia · ' + esc(o.name || o.login) + '</div>' + row('Ticket', '#' + esc(o.r)) + row('Precio', o.pR ? fmt(o.pR, 2) : '—') + row('Lotes', fmt(o.lotsR, 2)) + row('Riesgo', o.riskR ? '$' + fmt(o.riskR) : '—') + row('P&L', o.pf != null ? sgn(o.pf, 2) : (o.nodata ? 'sin datos (el receptor no leyó el cierre)' : stale ? '⚠ abierta, la madre ya cerró' : 'abierta')) +
+      '<div class="sub" style="margin-top:8px">Diferencia</div>' + row('Retraso', o.delay != null ? o.delay + ' ms' : '—') + row('Slippage', a == null ? '—' : (a > 0 ? '+' : '') + fmt(a, 2) + ' pts' + (a > 0 ? ' (en contra)' : a < 0 ? ' (a favor)' : '')) + row('Coste vs madre', cs != null ? sgn(cs, 2) : '—') + (o.reason ? row('Cierre', esc(o.reason)) : '') + '</div>';
+  }
+  return h;
+}
+function vCopRes() {
+  var c = D.cop, h = copFilters(false) + '<div class="fil"><button data-a="copHb" data-k="' + enc('x') + '">💓 Rojo a los ' + copHbMin() + ' min sin latido</button><button class="' + (copHbOff() ? 'on' : '') + '" data-a="copHbOff" data-k="' + enc('x') + '">' + (copHbOff() ? '🔕 Silenciado' : '🔔 Silenciar') + '</button></div>', L = copOps(), dl = L.map(function (o) { return o.delay; }).filter(function (v) { return v != null && v > 0; }), cs = L.map(copCost).filter(function (v) { return v != null; });
+  var rk = L.filter(function (o) { return o.riskM > 0; }), same = rk.length ? rk.filter(copSame).length / rk.length * 100 : null, open = copOpenAll().length;
+  var avs = c.ev.filter(function (e) { return (!S.copCh || e.ch === S.copCh) && e.sev !== 'I' && copEvOpen(e); }), cost = cs.length ? cs.reduce(function (s, v) { return s + v; }, 0) : null, ad = copAvg(dl);
+  h += '<div class="grid2">' + copCard('Copias · periodo', L.length, '', open + ' abiertas ahora' + (L.filter(function (o) { return !o.tClose && copMother(o); }).length ? ' · ⚠ ' + L.filter(function (o) { return !o.tClose && copMother(o); }).length + ' con la madre cerrada' : '') + (L.filter(function (o) { return o.nodata; }).length ? ' · ' + L.filter(function (o) { return o.nodata; }).length + ' sin datos' : '')) + copCard('Retraso medio', dl.length ? Math.round(ad) + ' ms' : '—', dl.length && ad < 300 ? 'g' : '', dl.length ? 'máx ' + Math.round(Math.max.apply(null, dl)) + ' ms' : '') +
+    copCard('Riesgo igual', same == null ? '—' : fmt(same, 1) + '%', same == null ? '' : same >= 95 ? 'g' : 'r', rk.length ? (rk.length - rk.filter(copSame).length) + ' con desvío' : '') + copCard('Avisos sin ver', avs.length, avs.length ? 'r' : 'g', avs.filter(function (e) { return e.sev === 'E'; }).length + ' críticos') + '</div>';
+  h += '<div style="height:8px"></div>' + copCard('Coste de copiar', cost == null ? '—' : sgn(cost, 0), cost == null ? '' : cl(cost), cost == null ? 'falta el CSV de la cuenta madre en Cuentas VPS' : 'frente a la madre · ' + cs.length + ' operaciones');
+  var now = new Date();
+  (S.copCh ? [S.copCh] : copChannels()).forEach(function (ch) {
+    var mo = (c.mothers || {})[ch], ma = copMotherAcc(ch), rs2 = copRecvs().filter(function (r) { return r.ch === ch; }), lastOp = null;
+    c.ops.forEach(function (o) { if (o.ch === ch) { var t = o.tClose || o.tOpen; if (t && (!lastOp || t > lastOp)) lastOp = t; } });
+    var bal = ma ? (ma.equity != null ? ma.equity : ma.balance) : null;
+    h += '<div class="sec">Canal ' + esc(ch) + ' · madre → receptores</div><div class="card ' + (ma ? 'click ' : '') + 'hero"' + (ma ? ' data-a="acc" data-k="' + enc(ma.id) + '"' : '') + '><div class="sub">' + esc(mo ? mo.name : 'Madre') + (mo ? ' · cuenta ' + esc(mo.login) : '') + '</div><div class="row" style="align-items:center"><div class="big g">' + (bal != null ? '$ ' + fmt(bal) : '—') + '</div>' + chip('● ' + rs2.length + ' receptor' + (rs2.length === 1 ? '' : 'es'), 'g') + '</div><div class="cdet" style="margin-top:6px">' + (lastOp ? 'Última copia ' + copAgo(lastOp) : 'Sin copias todavía') + '</div></div>';
+    if (!rs2.length) h += '<div class="note">Todavía no hay receptores en este canal.</div>';
+    rs2.forEach(function (r) {
+      var st = copRxStatus(r), mine = c.ops.filter(function (o) { return o.ch === r.ch && o.login === r.login; }), lo = mine.filter(function (o) { return copRangeOk(o.tClose || o.tOpen); });
+      var d2 = lo.map(function (o) { return o.delay; }).filter(function (v) { return v > 0; }), op = mine.filter(function (o) { return !o.tClose; }).length, rr = lo.filter(function (o) { return o.riskM > 0; });
+      var acc = allAccs().filter(function (a) { return String(a.number) === String(r.login); })[0], today = 0; mine.forEach(function (o) { if (o.tClose && sameDay(o.tClose, now) && o.pf != null) today += o.pf; });
+      var b2 = acc ? (acc.equity != null ? acc.equity : acc.balance) : null;
+      h += '<div class="card ' + (st[0] === 'er' ? 'cdown' : st[0] === 'wa' ? 'cwarn' : '') + '"><div class="row" style="align-items:center"><div style="min-width:0"><div class="nm">' + esc(r.name) + '</div><div class="lbl" style="margin-top:3px;' + (st[0] === 'er' ? 'color:var(--red)' : st[0] === 'wa' ? 'color:var(--gold)' : '') + '">' + st[1] + '</div></div><div style="text-align:right"><div class="big" style="font-size:20px">' + (b2 != null ? '$ ' + fmt(b2) : '<span class="d" style="font-size:13px">' + esc(r.login) + '</span>') + '</div><div class="mono ' + cl(today) + '" style="font-size:11px">hoy ' + sgn(today, 0) + '</div></div></div><div class="chips">' + chip(op + ' abiertas') + chip(lo.length + ' copias') + chip('retraso ' + (d2.length ? Math.round(copAvg(d2)) + ' ms' : '—')) + chip('riesgo igual ' + (rr.length ? Math.round(rr.filter(copSame).length / rr.length * 100) + '%' : '—')) + '</div></div>';
+    });
+  });
+  var opn = copOpenAll().sort(function (a, b) { return (b.tOpen || 0) - (a.tOpen || 0); });
+  if (opn.length) h += '<div class="sec">Abiertas ahora · ' + opn.length + '</div><div class="card">' + opn.map(function (o) { return copRow(o, false); }).join('') + '</div>';
+  var cls = L.filter(function (o) { return o.tClose; }).sort(function (a, b) { return b.tClose - a.tClose; }), nHoy = cls.filter(function (o) { return sameDay(o.tClose, new Date()); }).length, tl = cls.slice(0, Math.max(8, nHoy));
+  h += '<div class="sec">Últimas copias cerradas' + (nHoy ? ' · hoy ' + nHoy : '') + '</div>' + (tl.length ? '<div class="card">' + tl.map(function (o) { return copRow(o, false); }).join('') + '</div>' : '<div class="note">Sin copias en este periodo.</div>');
+  return h;
+}
+function vCopCos() {
+  var c = D.cop, h = copFilters(true), L = copOps(), rs = copRecvs().filter(function (r) { return !S.copAcc || r.key === S.copAcc; });
+  if (!L.some(function (o) { return copCost(o) != null; })) {
+    var ms = Object.keys(c.mothers || {}).map(function (k) { return c.mothers[k].login; }).join(', ');
+    return h + '<div class="note">Para calcular el coste de copiar hace falta el CSV de la cuenta madre en la carpeta de <b>Cuentas VPS</b> (el EA_Trades_… cuyo número de cuenta coincide con el de la madre' + (ms ? ': <b>' + esc(ms) + '</b>' : '') + ').</div>';
+  }
+  var rows = rs.map(function (r) {
+    var m = L.filter(function (o) { return o.ch === r.ch && o.login === r.login; }), cs = m.map(copCost).filter(function (v) { return v != null; }), ad = m.map(copAdv).filter(function (v) { return v != null; }), dl = m.map(function (o) { return o.delay; }).filter(function (v) { return v > 0; });
+    var pc = m.filter(function (o) { return copMNet(o) != null; }), pm = 0, pr = 0; pc.forEach(function (o) { pm += copMNet(o); pr += o.pf; });
+    var rk = m.filter(function (o) { return o.riskM > 0; });
+    return { r: r, n: m.length, ad: copAvg(ad), dl: copAvg(dl), cost: cs.reduce(function (s, v) { return s + v; }, 0), pm: pm, pr: pr, nc: cs.length, risk: rk.length ? rk.filter(copSame).length / rk.length * 100 : null };
+  });
+  var tot = rows.reduce(function (s, x) { return s + x.cost; }, 0), withC = rows.filter(function (x) { return x.nc; }), best = withC.slice().sort(function (a, b) { return b.cost - a.cost; })[0], worst = withC.slice().sort(function (a, b) { return a.cost - b.cost; })[0], adAll = copAvg(L.map(copAdv).filter(function (v) { return v != null; }));
+  h += '<div class="grid2">' + copCard('Coste total de copiar', sgn(tot, 0), cl(tot), 'periodo · ' + rows.length + ' receptores') + copCard('Slippage medio', adAll == null ? '—' : (adAll > 0 ? '+' : '') + fmt(adAll, 2) + ' pts', adAll > 0 ? 'r' : 'g', 'copia − madre (+ en contra)') +
+    copCard('Mejor receptor', best ? esc(best.r.name) : '—', 'g', best ? sgn(best.cost, 0) + ' vs madre' : '') + copCard('Peor receptor', worst ? esc(worst.r.name) : '—', 'r', worst ? sgn(worst.cost, 0) + ' vs madre' : '') + '</div>';
+  var cd = function (o) { return o.tClose; };
+  if (S.copAcc) {
+    var m = L.filter(function (o) { return copMNet(o) != null && o.tClose; }).sort(function (a, b) { return a.tClose - b.tClose; }), a = 0, b = 0;
+    h += '<div class="card" style="margin-top:12px"><div class="row" style="align-items:flex-start"><div class="lbl">Equity: madre (mismo riesgo) vs copia</div><div style="text-align:right">' + chip('— Madre', 'g') + '<div style="height:4px"></div>' + chip('-- Copia', 'b') + '</div></div>' + copLine([m.map(function (o) { return [cd(o), (a += copMNet(o))]; }), m.map(function (o) { return [cd(o), (b += o.pf)]; })], ['#e8eef7', '#18b4ff']) + '</div>';
+  } else {
+    var ser = rows.map(function (x) { var cc = 0; return L.filter(function (o) { return o.ch === x.r.ch && o.login === x.r.login && copCost(o) != null && o.tClose; }).sort(function (p, q) { return p.tClose - q.tClose; }).map(function (o) { return [o.tClose, (cc += copCost(o))]; }); });
+    h += '<div class="card" style="margin-top:12px"><div class="lbl">Coste de copiar acumulado ($) por receptor</div>' + copLine(ser, COP_COLS) + '<div class="chips" style="margin-top:8px">' + rows.map(function (x, i) { return '<span class="chip" style="border-color:' + COP_COLS[i % COP_COLS.length] + '">' + esc(x.r.name) + '</span>'; }).join('') + '</div></div>';
+  }
+  h += '<div class="sec">Por receptor</div><div class="card">' + rows.map(function (x) { return '<div class="ctr"><div class="l"><b>' + esc(x.r.name) + '</b><span class="d">' + x.n + ' copias · retraso ' + (x.dl == null ? '—' : Math.round(x.dl) + ' ms') + ' · riesgo igual ' + (x.risk == null ? '—' : Math.round(x.risk) + '%') + (x.ad == null ? '' : ' · desliz. ' + (x.ad > 0 ? '+' : '') + fmt(x.ad, 2)) + '<br>madre ' + sgn(x.pm, 0) + ' · copia ' + sgn(x.pr, 0) + '</span></div><div class="r2 ' + cl(x.cost) + '"><b>' + sgn(x.cost, 0) + '</b></div></div>'; }).join('') + '</div>' +
+    '<div class="cdet" style="margin-top:8px">Coste = P&amp;L de la copia − P&amp;L de la madre escalado al mismo riesgo en dólares que la copia (incluye slippage, retraso y comisiones).</div>';
+  return h;
+}
+function vCopCal() {
+  var c = D.cop, h = copFilters(true), L = copOps(), dl = L.map(function (o) { return o.delay; }).filter(function (v) { return v != null && v > 0; });
+  var B = [50, 75, 100, 125, 150, 200, 300, 500], labs = ['<50'].concat(B.slice(1).map(function (v) { return '<' + v; }), ['500+']), cnt = []; for (var i = 0; i <= B.length; i++) cnt.push(0);
+  dl.forEach(function (v) { var k = -1; for (var j = 0; j < B.length; j++) if (v < B[j]) { k = j; break; } if (k < 0) k = B.length; cnt[k]++; });
+  h += '<div class="card"><div class="lbl">Distribución del retraso (ms)</div>' + (dl.length ? copBars(cnt, labs, '#18b4ff') : '<div class="d" style="font-size:12px;padding:16px 0;text-align:center">Sin datos de retraso</div>') + '</div>';
+  var g = {}; L.forEach(function (o) { var k = copSid(o); if (!k) return; var x = g[k] = g[k] || { id: k, n: 0, dl: [], ad: [], c: 0, nc: 0 }; x.n++; if (o.delay > 0) x.dl.push(o.delay); var a = copAdv(o); if (a != null) x.ad.push(a); var cc = copCost(o); if (cc != null) { x.c += cc; x.nc++; } });
+  var rk = Object.keys(g).map(function (k) { return g[k]; }).sort(function (a, b) { return (copAvg(b.dl) || 0) - (copAvg(a.dl) || 0); }).slice(0, 8);
+  h += '<div class="sec">EAs con más retraso</div>' + (rk.length ? '<div class="card">' + rk.map(function (x) { return '<div class="ctr"><div class="l"><b>' + esc(x.id.replace(/_/g, '.')) + '</b><span class="d">' + x.n + ' copias · retraso ' + (x.dl.length ? Math.round(copAvg(x.dl)) + ' ms' : '—') + (x.ad.length ? ' · desliz. ' + fmt(copAvg(x.ad), 2) : '') + '</span>' + copBtns(x.id) + '</div><div class="r2 ' + (x.nc ? cl(x.c) : 'd') + '">' + (x.nc ? sgn(x.c, 0) : '—') + '</div></div>'; }).join('') + '</div>' : '<div class="note">Sin datos.</div>');
+  var rs = copRecvs();
+  h += '<div class="sec">Por receptor</div><div class="card">' + (rs.length ? rs.map(function (r) {
+    var m = L.filter(function (o) { return o.ch === r.ch && o.login === r.login; }), d = m.map(function (o) { return o.delay; }).filter(function (v) { return v > 0; }).sort(function (a, b) { return a - b; }), rr = m.filter(function (o) { return o.riskM > 0; });
+    return '<div class="ctr"><div class="l"><b>' + esc(r.name) + '</b><span class="d">' + m.length + ' copias · media ' + (d.length ? Math.round(copAvg(d)) + ' ms' : '—') + ' · p95 ' + (d.length ? Math.round(d[Math.floor(d.length * 0.95)]) + ' ms' : '—') + ' · máx ' + (d.length ? Math.round(d[d.length - 1]) + ' ms' : '—') + '</span></div><div class="r2 ' + (rr.length && rr.filter(copSame).length / rr.length >= 0.95 ? 'g' : 'a') + '">' + (rr.length ? Math.round(rr.filter(copSame).length / rr.length * 100) + '%' : '—') + '<br><span class="d">riesgo igual</span></div></div>';
+  }).join('') : '<div class="d" style="padding:6px 0">Sin receptores.</div>') + '</div>';
+  var cut = {}; c.ev.filter(function (e) { return (!S.copCh || e.ch === S.copCh) && e.who === 'master' && (/^(STALE|LAG)/.test(e.key) || /sin señal|Emisor ocupado/i.test(e.txt || '')); }).forEach(function (e) { var k = mkey(e.t2) + '-' + pad(e.t2.getDate()); cut[k] = (cut[k] || 0) + (e.cnt || 1); });
+  var days = [], dl2 = []; for (var q = 13; q >= 0; q--) { var d = new Date(Date.now() - q * 864e5), k = mkey(d) + '-' + pad(d.getDate()); days.push(cut[k] || 0); dl2.push(pad(d.getDate())); }
+  h += '<div class="card" style="margin-top:12px"><div class="lbl">Cortes de la madre por día · 14 días</div>' + copBars(days, dl2, '#ffb02e') + '<div class="cdet">«Madre sin señal» + «Emisor ocupado»: cuándo se queda parada la MT4 madre.</div></div>';
+  return h;
+}
+function vCopSeg() {
+  var h = copFilters(true), st = S.copSt || '', L = copOps().slice().sort(function (a, b) { return (b.tClose || b.tOpen) - (a.tClose || a.tOpen); });
+  if (st) L = L.filter(function (o) { return st === 'ABIERTA' ? !o.tClose : o.reason === st; });
+  var chips = [['', 'Todos'], ['ABIERTA', 'Abiertas'], ['MADRE', 'Cierre madre'], ['SL', 'SL'], ['TP', 'TP'], ['STOPOUT', 'Stop out'], ['MANUAL', 'Manual']];
+  h += '<div class="fil">' + chips.map(function (x) { return '<button class="' + (st === x[0] ? 'on' : '') + '" data-a="copSt" data-k="' + enc(x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>';
+  var n = S.copMore || 40, show = L.slice(0, n);
+  h += '<div class="sec">Operación a operación · ' + L.length + ' copias</div>' + (show.length ? '<div class="card">' + show.map(function (o) { return copRow(o, true); }).join('') + '</div>' : '<div class="note">No hay copias en este periodo.</div>');
+  if (L.length > n) h += '<button class="btn sec2" data-a="copMore">Ver más (' + (L.length - n) + ')</button>';
+  h += '<div class="cdet" style="margin:8px 2px">Pulsa una fila para ver madre, copia y diferencia.</div>';
+  return h;
+}
+function vCopAv() {
+  var c = D.cop, sv = S.copSev || '', h = copFilters(true), n = new Date();
+  var evs = c.ev.filter(function (e) { return (!S.copCh || e.ch === S.copCh) && (!sv || e.sev === sv); });
+  if (S.copAcc) { var lg = S.copAcc.split('|')[1]; evs = evs.filter(function (e) { return e.who === lg || e.key.indexOf('_' + lg + '_') > 0 || e.key.slice(-('_' + lg).length) === '_' + lg; }); }
+  var nOld = evs.filter(function (e) { return !copEvOpen(e) && n - e.t2 > 864e5; }).length;
+  if (!S.copOld) evs = evs.filter(function (e) { return copEvOpen(e) || n - e.t2 <= 864e5; });
+  evs.sort(function (a, b) { return b.t2 - a.t2; });
+  h += '<div class="fil">' + [['', 'Todas'], ['E', 'Críticos'], ['W', 'Avisos'], ['I', 'Info']].map(function (x) { return '<button class="' + (sv === x[0] ? 'on' : '') + '" data-a="copSev" data-k="' + enc(x[0]) + '">' + x[1] + '</button>'; }).join('') + (nOld || S.copOld ? '<button class="' + (S.copOld ? 'on' : '') + '" data-a="copOld">' + (S.copOld ? 'Ocultar vistos antiguos' : 'Mostrar ' + nOld + ' vistos antiguos') + '</button>' : '') + '</div>';
+  var row = function (e) {
+    var vis = !copEvOpen(e);
+    return '<div class="ctr" style="align-items:stretch;' + (vis ? 'opacity:.55' : '') + '"><span class="csev" style="background:' + copEvColor(e) + '"></span><div class="l"><b>' + copEvTitle(e) + (e.cnt > 1 ? '<span class="ccnt">×' + e.cnt + '</span>' : '') + (e.tg ? '<span class="ccnt">Telegram ✓</span>' : '') + '</b><span class="cdet">' + esc(String(e.txt).replace(/^(Copia sin cerrar|Resuelto): ?/, '')) + '<br>' + esc(copWho(e)) + '</span></div><div class="r2 d">' + copHm(e.t2) + '<br>' + copAgo(e.t2) + (vis ? '' : '<br><span class="a" data-a="copSee" data-k="' + enc(copEvKey(e)) + '" style="cursor:pointer">✔ visto</span>') + '</div></div>';
+  };
+  if (!evs.length) return h + '<div class="empty"><div class="ic">✅</div><div class="et">Sin avisos</div><div class="es">Todo está copiando bien.</div></div>';
+  var att = evs.filter(function (e) { return e.sev === 'E' && copEvOpen(e); }), rest = evs.filter(function (e) { return !(e.sev === 'E' && copEvOpen(e)); });
+  if (att.length) h += '<div class="sec">Requiere atención</div><div class="card ccrit">' + att.map(row).join('') + '</div>';
+  var groups = {}, order = [];
+  rest.forEach(function (e) { var k = sameDay(e.t2, n) ? 'Hoy' : sameDay(e.t2, new Date(n - 864e5)) ? 'Ayer' : copDm(e.t2) + ' ' + e.t2.getFullYear(); if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(e); });
+  order.forEach(function (k) { h += '<div class="sec">' + k + '</div><div class="card">' + groups[k].slice(0, 60).map(row).join('') + '</div>'; });
+  h += '<button class="btn sec2" data-a="copSeen">Marcar todo como visto</button>';
+  return h;
+}
+
 /* ---------- ajustes ---------- */
 function folderId(v) { v = String(v || '').trim(); var m = /folders\/([\w-]{10,})/.exec(v) || /[?&]id=([\w-]{10,})/.exec(v); return m ? m[1] : v; }
 function vAjustes() {
@@ -1937,10 +2449,14 @@ function vAjustes() {
     '<button class="btn pri" data-a="connect">' + (ok ? '🔄 Reconectar' : '🔗 Conectar con Google Drive') + '</button>' +
     '<div class="set"><div class="st">📁 SQX históricos</div><div class="sr"><input id="fSqx" value="' + esc(F.sqx) + '" placeholder="ID o enlace de carpeta"></div></div>' +
     '<div class="set"><div class="st">📚 Librería (FGX LIBRERIA)</div><div class="sr"><input id="fLib" value="' + esc(F.lib) + '" placeholder="Vacío = la busco por nombre en tu Drive"></div></div>' +
+    '<div class="set"><div class="st">🔁 FGX Copier (avisos y copias)</div><div class="sr"><input id="fCop" value="' + esc(F.cop) + '" placeholder="Vacío = la busco por nombre «FGX Copier» en tu Drive"></div></div>' +
     '<div class="set"><div class="st">☁️ Cuentas VPS</div><div class="sr"><input id="fVps" value="' + esc(F.vps) + '" placeholder="ID o enlace de carpeta"></div></div>' +
     '<div class="set"><div class="st">🖥️ Demo PC</div><div class="sr"><input id="fDemo" value="' + esc(F.demo) + '" placeholder="ID o enlace de carpeta"></div></div>' +
+    '<div class="set"><div class="st">🖥️ Demo PC MT5</div><div class="sr"><input id="fDemo5" value="' + esc(F.demo5) + '" placeholder="Vacío = la busco por nombre «Csv demo pc MT5»"></div></div>' +
     '<button class="btn sec2" data-a="saveF">💾 Guardar carpetas</button>' +
     '<div class="set"><div class="st">Alertas</div><div class="sr"><div><div>Días sin operar</div><div class="ss">Marca "sin operar" a un EA pasado este nº de días</div></div><input class="n" id="alertIn" type="number" min="1" max="90" value="' + ALERT_DAYS + '"></div></div>' +
+    '<div class="set"><div class="st">Cuentas fondeadas</div><div class="sr"><div><div>Aviso naranja (días sin operar)</div><div class="ss">Las cuentas con «fondeada» en el nombre</div></div><input class="n" id="fondW" type="number" min="1" max="90" value="' + FOND_W + '"></div><div class="sr"><div><div>Aviso rojo (días sin operar)</div><div class="ss">Las empresas suelen dar de baja a los 30</div></div><input class="n" id="fondR" type="number" min="1" max="90" value="' + FOND_R + '"></div><div class="sr"><input id="fondS" value="' + esc(FOND_SKIP) + '" placeholder="No vigilar (separadas por coma), p. ej. COPY FONDEADAS"></div></div>' +
+    '<div class="set"><div class="st">Cuentas de examen</div><div class="sr"><div><div>Aviso naranja (días sin operar)</div><div class="ss">Cuentas cuyo nombre lleva una de las palabras de abajo</div></div><input class="n" id="examW" type="number" min="1" max="90" value="' + EXAM_W + '"></div><div class="sr"><div><div>Aviso rojo (días sin operar)</div></div><input class="n" id="examR" type="number" min="1" max="90" value="' + EXAM_R + '"></div><div class="sr"><input id="examK" value="' + esc(EXAM_KW) + '" placeholder="Palabras del nombre, separadas por coma"></div></div>' +
     '<button class="btn sec2" data-a="refresh">🔄 Actualizar datos</button>' +
     '<div class="set"><div class="st">Lectura</div><div class="sr"><div><div>Cuentas VPS / Demo / SQX</div><div class="ss">' + D.vps.length + ' / ' + D.demo.length + ' / ' + Object.keys(D.sqx).length + ' estrategias (' + D.sqxFiles + ' CSV en la carpeta) · Librería: ' + Object.keys(D.lib.meta).length + ' EAs clasificados</div></div></div></div>';
   if (D.warn.length) h += '<div class="set"><div class="st" style="color:var(--gold)">⚠ Archivos con avisos (' + D.warn.length + ')</div>' + D.warn.slice(0, 25).map(function (w) { return '<div class="sr" style="font-size:11px;color:var(--dim)">' + esc(w) + '</div>'; }).join('') + '</div>';
@@ -1955,13 +2471,43 @@ function render() {
   CH = [];
   try {
     if (top) h = top.t === 'acc' ? vAcc(top) : top.t === 'ea' ? vEA(top) : top.t === 'sid' ? vSid(top) : top.t === 'pf' ? vPort(top) : top.t === 'pick' ? vPick(top) : top.t === 'fav' ? vFavDetail(top) : vRachaAcc(top);
-    else h = S.tab === 'cuentas' ? vAccounts('vps') : S.tab === 'demo' ? vAccounts('demo') : S.tab === 'lib' ? vLibreria() : S.tab === 'port' ? vPorts() : S.tab === 'fond' ? vFond() : S.tab === 'mas' ? vMas() : S.tab === 'rachas' ? vRachas() : S.tab === 'favs' ? vFavs() : S.tab === 'ranking' ? vRanking() : vAjustes();
+    else h = S.tab === 'cuentas' ? vAccounts('vps') : S.tab === 'demo' ? vAccounts('demo') : S.tab === 'lib' ? vLibreria() : S.tab === 'port' ? vPorts() : S.tab === 'fond' ? vFond() : S.tab === 'cop' ? vCop() : S.tab === 'mas' ? vMas() : S.tab === 'rachas' ? vRachas() : S.tab === 'favs' ? vFavs() : S.tab === 'ranking' ? vRanking() : vAjustes();
   } catch (err) { console.error(err); h = emptyHtml('⚠️', 'Algo falló al mostrar esta pantalla', esc(err.message), '<button class="btn pri" data-a="back">Volver</button>'); }
-  var id = viewId(); el.innerHTML = h; drawCharts(); loadImgs();
+  var id = viewId(); el.innerHTML = h; drawCharts(); loadImgs(); copBadge(); fondBadges();
   el.scrollTop = scrollMem[id] || 0;
 }
 document.getElementById('content').addEventListener('scroll', function () { scrollMem[viewId()] = this.scrollTop; }, { passive: true });
 
+/* ---------- visor de capturas a pantalla completa (zoom con dos dedos, arrastrar, doble toque) ---------- */
+(function () {
+  var lb = document.getElementById('lb'), im = document.getElementById('lbi'), st = { s: 1, x: 0, y: 0 }, ptr = {}, d0 = 0, s0 = 1, moved = false, lastTap = 0;
+  function ap() { if (st.s <= 1.001) { st.s = 1; st.x = 0; st.y = 0; } im.style.transform = 'translate(' + st.x + 'px,' + st.y + 'px) scale(' + st.s + ')'; }
+  function open(src) { im.src = src; st = { s: 1, x: 0, y: 0 }; ptr = {}; ap(); lb.hidden = false; history.pushState({ d: S.stack.length, lb: 1 }, ''); }
+  function close(fromPop) { if (lb.hidden) return; lb.hidden = true; im.removeAttribute('src'); if (!fromPop && history.state && history.state.lb) history.back(); }
+  window.lbOpen = open; window.lbClose = close; window.lbIsOpen = function () { return !lb.hidden; };
+  document.getElementById('lbx').addEventListener('click', function (e) { e.stopPropagation(); close(); });
+  function dist() { var k = Object.keys(ptr); if (k.length < 2) return 0; var a = ptr[k[0]], b = ptr[k[1]]; return Math.hypot(a.x - b.x, a.y - b.y); }
+  lb.addEventListener('pointerdown', function (e) { if (e.target.id === 'lbx') return; try { lb.setPointerCapture(e.pointerId); } catch (x) {} ptr[e.pointerId] = { x: e.clientX, y: e.clientY }; moved = false; if (Object.keys(ptr).length === 2) { d0 = dist(); s0 = st.s; } });
+  lb.addEventListener('pointermove', function (e) {
+    var p = ptr[e.pointerId]; if (!p) return; var n = Object.keys(ptr).length;
+    if (n >= 2) { ptr[e.pointerId] = { x: e.clientX, y: e.clientY }; var d = dist(); if (d0 > 0) { st.s = Math.min(6, Math.max(1, s0 * d / d0)); moved = true; ap(); } }
+    else if (st.s > 1) { st.x += e.clientX - p.x; st.y += e.clientY - p.y; ptr[e.pointerId] = { x: e.clientX, y: e.clientY }; moved = true; ap(); }
+    else if (Math.abs(e.clientX - p.x) + Math.abs(e.clientY - p.y) > 8) moved = true;
+  });
+  function up(e) {
+    if (!ptr[e.pointerId]) return; var n = Object.keys(ptr).length; delete ptr[e.pointerId];
+    if (n === 1 && !moved) {
+      var now = Date.now();
+      if (now - lastTap < 320) { st.s = st.s > 1 ? 1 : 2.5; st.x = 0; st.y = 0; ap(); lastTap = 0; }
+      else { lastTap = now; if (e.target === lb) close(); }
+    }
+    if (Object.keys(ptr).length === 1) { var k = Object.keys(ptr)[0]; d0 = 0; moved = true; }
+  }
+  lb.addEventListener('pointerup', up); lb.addEventListener('pointercancel', up);
+  lb.addEventListener('wheel', function (e) { e.preventDefault(); st.s = Math.min(6, Math.max(1, st.s * (e.deltaY < 0 ? 1.15 : 0.87))); ap(); }, { passive: false });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  window.addEventListener('popstate', function () { if (!lb.hidden) close(true); });
+})();
 var ACT = {
   back: function () { if (S.stack.length) pop(); else render(); },
   connect: connect, refresh: refresh,
@@ -1978,6 +2524,8 @@ var ACT = {
   faUse: function (k) { var o = FA.res.top[JSON.parse(k)], risk = {}; o.m.forEach(function (x) { risk[x.E.id] = x.r; }); FD.work = { id: 'work', name: 'Combinación elegida', ids: o.m.map(function (x) { return x.E.id; }), risk: risk, base: FAD.rmin }; FD.pid = 'work'; FD.risk = {}; FD.res = null; scrollMem[viewId()] = 0; toast('Cargada arriba: pulsa «Simular mes a mes»'); render(); },
   faSave: function (k) { var i = JSON.parse(k), o = FA.res.top[i], risk = {}; o.m.forEach(function (x) { risk[x.E.id] = x.r; }); pfCreate('🎯 Fondeo #' + (i + 1) + ' · ' + new Date().toLocaleDateString('es-ES'), o.m.map(function (x) { return x.E.id; }), risk, FAD.rmin, FD.src); toast('✅ Guardado en Portafolios (Manuales)'); render(); },
   faMC: function (k) { var i = JSON.parse(k), o = FA.res.top[i]; FA.mc[i] = mcRun(o.tr.map(function (x) { return x[1]; }), { cap: CAP, limDD: Math.min(FD.p1.m, FD.p2.on ? FD.p2.m : 100) }); render(); },
+  pfCopy: function () { var t = S.stack[S.stack.length - 1], p = pfBy(t.pid); if (!p) return; var n = pfCreate(p.name + ' (copia)', p.ids, p.risk, p.base, p.src); toast('✅ Copiado a Manuales'); S.stack.pop(); push({ t: 'pf', pid: n.id }); },
+  resSrc: function (k) { S.resSrc = JSON.parse(k); render(); },
   pfMode: function (k) { S.pfMode = JSON.parse(k); render(); },
   cfgT: function (k) { k = JSON.parse(k); if (k.indexOf('dir:') === 0) { var d = k.slice(4), i = AU.dirs.indexOf(d); if (i >= 0) { if (AU.dirs.length > 1) AU.dirs.splice(i, 1); } else AU.dirs.push(d); } else if (k === 'au.favOnly') AU.favOnly = !AU.favOnly; else if (k === 'lp.bad') LP.bad = LP.bad === 'discard' ? 'warn' : 'discard'; else LP[k.slice(3)] = !LP[k.slice(3)]; cfgSave(); render(); },
   discT: function (k) { k = JSON.parse(k); S.discOpen = S.discOpen === k ? '' : k; render(); },
@@ -1992,6 +2540,19 @@ var ACT = {
   lpSave: function (k) { var i = JSON.parse(k), o = LP.res.top[i], risk = {}; o.m.forEach(function (x) { risk[x.id] = x.r; }); var p = pfCreate('Robusto ' + o.m.length + ' EAs · ' + new Date().toLocaleDateString('es-ES'), o.m.map(function (x) { return x.id; }), risk, LP.rmin, o.key === 'bt' ? 'sqx' : 'demo'); p.kind = 'robust'; pfTouch(p); toast('✅ Guardado en Robustos'); render(); },
   pfMC: function () { var t = S.stack[S.stack.length - 1], p = pfBy(t.pid), src = p.src || 'demo', c = pfCalc(p, src); S.pfMC = S.pfMC || {}; S.pfMC[p.id + ':' + src] = mcRun(c.trades.map(function (x) { return x.pnl; }), { cap: CAP, limDD: MCD.limDD }); render(); },
   noop: function () {},
+  copTab: function (k) { S.copTab = JSON.parse(k); S.copOpen = ''; S.copMore = 0; render(); },
+  copRange: function (k) { S.copRange = JSON.parse(k); S.copMore = 0; render(); },
+  copAcc: function (k) { S.copAcc = JSON.parse(k); S.copMore = 0; render(); },
+  copCh: function (k) { S.copCh = JSON.parse(k); S.copAcc = ''; S.copMore = 0; render(); },
+  copSt: function (k) { S.copSt = JSON.parse(k); S.copMore = 0; render(); },
+  copSev: function (k) { S.copSev = JSON.parse(k); render(); },
+  copOld: function () { S.copOld = !S.copOld; render(); },
+  copMore: function () { S.copMore = (S.copMore || 40) + 40; render(); },
+  copOpen: function (k) { k = JSON.parse(k); S.copOpen = S.copOpen === k ? '' : k; render(); },
+  copSee: function (k) { copSeenSet().add(JSON.parse(k)); copSaveSeen(); render(); },
+  copHb: function () { var v = copHbMin(), n = v === 2 ? 4 : v === 4 ? 10 : v === 10 ? 30 : 2; lsSet('tm_cop_hb', String(n)); render(); toast('💓 Rojo a los ' + n + ' min sin latido'); },
+  copHbOff: function () { lsSet('tm_cop_hboff', copHbOff() ? '0' : '1'); render(); },
+  copSeen: function () { lsSet('tm_cop_seen', String(Date.now())); ((D.cop && D.cop.ev) || []).forEach(function (e) { copSeenSet().add(copEvKey(e)); }); copSaveSeen(); render(); toast('✅ Marcado como visto'); },
   pfSrc: function (k) { S.pfSrc = JSON.parse(k); render(); },
   pfSrcD: function (k) { var t = S.stack[S.stack.length - 1], p = pfBy(t.pid); if (p) { p.src = JSON.parse(k); pfLocalSave(); render(); } },
   pfNew: function () { var n = pfLive().length + 1, p = { id: 'p' + Date.now().toString(36), name: 'Portafolio ' + n, ids: [], risk: {}, base: 200, src: S.pfSrc, created: Date.now() }; PF.list.push(p); pfTouch(p); push({ t: 'pf', pid: p.id }); },
@@ -2010,6 +2571,11 @@ var ACT = {
   srcSet: function (k) { var t = S.stack[S.stack.length - 1]; if (t && t.t === 'sid') { t.src = JSON.parse(k); if (t.tab === 'ops' && t.src === 'sqx') t.tab = 'stats'; S.opsDay = null; render(); } },
   accSet2: function (k) { var t = S.stack[S.stack.length - 1]; if (t && t.t === 'sid') { t.acc = JSON.parse(k); S.opsDay = null; render(); } },
   racha: function (k) { push({ t: 'racha', id: JSON.parse(k) }); },
+  vplat: function (k) { S.vp = JSON.parse(k); S.vEdit = false; lsSet('tm_vps_view', S.vp); render(); },
+  dplat: function (k) { S.dp = JSON.parse(k); S.vEdit = false; lsSet('tm_demo_plat', S.dp); render(); },
+  vedit: function () { S.vEdit = true; render(); },
+  vdone: function () { S.vEdit = false; render(); },
+  vtog: function (k) { var key = JSON.parse(k), v = vistaKeys(), i = v.indexOf(key); if (i >= 0) v.splice(i, 1); else v.push(key); vistaSet(v); S.vEdit = true; render(); },
   accTab: function (k) { S.stack[S.stack.length - 1].tab = JSON.parse(k); S.opsDay = null; render(); },
   eaTab: function (k) { S.stack[S.stack.length - 1].tab = JSON.parse(k); S.opsDay = null; render(); },
   rv: function (k) { S.rachaView = JSON.parse(k); render(); },
@@ -2017,13 +2583,16 @@ var ACT = {
   dayprev: function () { var d = new Date(S.opsDay || new Date()); d.setDate(d.getDate() - 1); S.opsDay = d; render(); },
   daynext: function () { var d = new Date(S.opsDay || new Date()); d.setDate(d.getDate() + 1); S.opsDay = sameDay(d, new Date()) || d > new Date() ? null : d; render(); },
   saveF: function () {
-    var a = folderId(document.getElementById('fVps').value), b = folderId(document.getElementById('fDemo').value), c = folderId(document.getElementById('fSqx').value), l = folderId(document.getElementById('fLib').value);
+    var a = folderId(document.getElementById('fVps').value), b = folderId(document.getElementById('fDemo').value), c = folderId(document.getElementById('fSqx').value), l = folderId(document.getElementById('fLib').value), cp = folderId((document.getElementById('fCop') || { value: '' }).value);
+    F.cop = cp || ''; lsSet('tm_folder_cop_id', F.cop); kvSet('copid', null); D.cop = null;
     F.lib = l || ''; lsSet('tm_folder_lib_id', F.lib); kvSet('libroot', null);
     if (a) { F.vps = a; lsSet('tm_folder_id', a); } if (b) { F.demo = b; lsSet('tm_folder2_id', b); } if (c) { F.sqx = c; lsSet('tm_folder_sqx_id', c); }
+    F.demo5 = folderId((document.getElementById('fDemo5') || { value: '' }).value) || ''; lsSet('tm_folder3_id', F.demo5); kvSet('demo5id', null);
     toast('✅ Carpetas guardadas'); D.vps = []; D.demo = []; D.sqx = {}; if (tokenOk()) loadAll(false); else render();
   }
 };
 document.getElementById('content').addEventListener('click', function (ev) {
+  var im0 = ev.target.closest && ev.target.closest('img.cap'); if (im0 && im0.src && im0.getAttribute('src')) { lbOpen(im0.src); return; }
   var t = ev.target.closest('[data-a]'); if (!t || t.disabled) return;
   var f = ACT[t.dataset.a]; if (f) f(t.dataset.k != null ? decodeURIComponent(t.dataset.k) : '', t);
 });
@@ -2034,9 +2603,14 @@ document.getElementById('content').addEventListener('change', function (ev) {
   if (ev.target.id === 'fdSel') { FD.pid = ev.target.value; FD.risk = {}; FD.res = null; render(); return; }
   if (ev.target.dataset.fr) { var rv = +String(ev.target.value).replace(',', '.'); if (rv > 0) { FD.risk[ev.target.dataset.fr] = rv; FD.res = null; } render(); return; }
   var t0 = S.stack[S.stack.length - 1], p0 = t0 && t0.t === 'pf' ? pfBy(t0.pid) : null;
+  if (p0 && p0.ro) { render(); return; }
   if (p0 && ev.target.dataset.rk) { var v = +String(ev.target.value).replace(',', '.'); if (v > 0) { p0.risk[ev.target.dataset.rk] = v; pfTouch(p0); } render(); return; }
   if (p0 && ev.target.id === 'pfName') { p0.name = ev.target.value.trim() || p0.name; pfTouch(p0); render(); return; }
   if (p0 && ev.target.id === 'pfBase') { var b = +String(ev.target.value).replace(',', '.'); if (b > 0) { p0.base = b; pfTouch(p0); } return; }
+  if (ev.target.id === 'fondW' || ev.target.id === 'fondR') { var fv = Math.min(90, Math.max(1, parseInt(ev.target.value) || (ev.target.id === 'fondW' ? 20 : 25))); if (ev.target.id === 'fondW') { FOND_W = fv; lsSet('tm_fond_w', fv); } else { FOND_R = fv; lsSet('tm_fond_r', fv); } fondBadges(); toast('✅ ' + fv + ' días'); }
+  if (ev.target.id === 'examW' || ev.target.id === 'examR') { var xv = Math.min(90, Math.max(1, parseInt(ev.target.value) || (ev.target.id === 'examW' ? 15 : 20))); if (ev.target.id === 'examW') { EXAM_W = xv; lsSet('tm_exam_w', xv); } else { EXAM_R = xv; lsSet('tm_exam_r', xv); } fondBadges(); toast('✅ ' + xv + ' días'); }
+  if (ev.target.id === 'examK') { EXAM_KW = ev.target.value; lsSet('tm_exam_kw', EXAM_KW); fondBadges(); toast('✅ Guardado'); }
+  if (ev.target.id === 'fondS') { FOND_SKIP = ev.target.value; lsSet('tm_fond_skip', FOND_SKIP); fondBadges(); toast('✅ Guardado'); }
   if (ev.target.id === 'alertIn') { ALERT_DAYS = Math.min(90, Math.max(1, parseInt(ev.target.value) || 7)); lsSet('tm_alert_days', ALERT_DAYS); toast('✅ ' + ALERT_DAYS + ' días'); }
 });
 document.getElementById('nav').addEventListener('click', function (ev) { var t = ev.target.closest('.it'); if (t) goTab(t.dataset.tab); });
